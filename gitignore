@@ -1,0 +1,6 @@
+node_modules/
+.env
+.DS_Store
+
+# Raw portfolio source files (screenshots, renders, videos). Optimized copies go in public/images/.
+material/
