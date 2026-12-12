@@ -2,56 +2,235 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Daylen Wheeler — Designer &amp; Creative Technologist</title>
-  <meta name="description" content="Daylen Wheeler designs and builds interfaces, iOS apps and interactive web experiences. Portfolio coming soon.">
-  <style>
-    :root {
-      --bg: #0f0f10;
-      --fg: #f2f0eb;
-      --muted: #9a978f;
-      --accent: #d9ff5b;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html, body { height: 100%; }
-    body {
-      background: var(--bg);
-      color: var(--fg);
-      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 2rem;
-    }
-    main { max-width: 40rem; width: 100%; }
-    .tag {
-      font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
-      font-size: 0.8rem;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--accent);
-      margin-bottom: 1.25rem;
-    }
-    h1 {
-      font-size: clamp(2.5rem, 8vw, 4.5rem);
-      line-height: 1.02;
-      font-weight: 700;
-      letter-spacing: -0.03em;
-      margin-bottom: 1.25rem;
-    }
-    p {
-      font-size: 1.125rem;
-      line-height: 1.6;
-      color: var(--muted);
-      max-width: 34rem;
-    }
-  </style>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daylen Wheeler, design engineer</title>
+  <meta name="description" content="Daylen Wheeler, design engineer and product designer. Two iOS launches and five years of UX/UI work in semiconductor testing.">
+  <meta name="theme-color" content="#111111">
+  <meta property="og:title" content="Daylen Wheeler, design engineer">
+  <meta property="og:description" content="Daylen Wheeler, design engineer and product designer. Two iOS launches and five years of UX/UI work in semiconductor testing.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/inter-tight-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/portfolio.css">
 </head>
 <body>
-  <main>
-    <div class="tag">Portfolio coming soon</div>
-    <h1>Daylen Wheeler</h1>
-    <p>Designer and creative technologist. I design and build interfaces, iOS apps and interactive web experiences.</p>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-arrow" viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"/></symbol>
+    <symbol id="i-next" viewBox="0 0 16 16"><path d="M2 8h11M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="square"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 12 12"><path d="M2.5 1.5h2.5v9H2.5zM7 1.5h2.5v9H7z" fill="currentColor"/></symbol>
+    <symbol id="i-play" viewBox="0 0 12 12"><path d="M2.5 1.2 10.5 6l-8 4.8z" fill="currentColor"/></symbol>
+  </svg>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav wrap">
+    <nav class="nav__row" aria-label="Main">
+      <a class="nav__name" href="#main">Daylen Wheeler</a>
+      <span class="nav__role mute">Hillsboro, OR · Open to remote work</span>
+      <span class="nav__links"><a href="#method">About</a><span aria-hidden="true">/</span><a href="#work">Work</a></span>
+      <a class="nav__cta" href="#contact">Contact<svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+    </nav>
+  </header>
+
+  <main id="main">
+
+<section class="intro wrap">
+<div><p class="label">Design engineer &amp; product designer</p>
+<h1>I design and<br>build products<br><em>from scratch.</em></h1>
+<p class="pitch">I independently launched two iOS apps and spent five years designing web tools and websites for semiconductor engineers.</p>
+<div class="actions"><a class="btn" href="#work">View work ↓</a><a class="btn btn--line" href="daylen-wheeler-resume.pdf">Résumé PDF</a></div>
+</div>
+<a class="feature" href="#dozu" aria-label="Explore the Dozu case study"><img src="images/dozu-screen.webp" alt="Dozu session creator"><span>01 &nbsp; / &nbsp; Dozu</span><b>↓</b></a>
+</section>
+<section class="wrap bio" id="method"><div><h2>About me</h2>
+<p>Making things is my favorite part of the job. I like starting with a rough idea, learning whatever I need to, and getting a first version working. I build with AI coding tools, so I usually design and ship the whole thing myself.</p>
+<p>I’m just as happy taking something apart to make it better. A lot of the time, the best fix is figuring out what to leave out.</p></div>
+<div><h2>Experience</h2>
+<p><b>Unbreakable LLC</b>Founder, product designer &amp; iOS developer</p>
+<p><b>TSSI</b>UX/UI designer · 2021–2026</p>
+<p><b>OHSU</b>Volunteer research assistant · 2019</p>
+<p><b>Portland State University</b>B.S. Psychology · 2018</p></div></section>
+<section id="work" class="wrap"><div class="sec-head"><h2>Selected work</h2><p>04 projects</p></div><div class="tiles">
+<a href="#dozu"><div><img src="images/dozu-site-2x.webp" alt=""></div><strong><small>01</small>Dozu <span>↓</span></strong>Personalized sleep audio · iOS</a><a href="#tssi"><div><img src="images/tssi-site-hero.webp" alt=""></div><strong><small>02</small>TSSI <span>↓</span></strong>Semiconductor tools · Web</a><a href="#rosary"><div><img src="images/rosary-site-2x.webp" alt=""></div><strong><small>03</small>Guided Prayer <span>↓</span></strong>Interactive 3D rosary · iOS</a>
+<a href="#phidx"><div class="logo-preview"><img src="images/phidx.webp" alt=""></div><strong><small>04</small>PhiDX <span>↓</span></strong>Logo design · YouTube &amp; Twitch</a></div></section>    <!-- 01 Dozu -->
+    <article class="case wrap" id="dozu" aria-labelledby="dozu-title">
+      <header class="grid case__head">
+        <span class="num case__num">01</span>
+        <h2 class="case__title" id="dozu-title">Dozu</h2>
+        <dl class="facts">
+          <div><dt>Role</dt><dd>Design, build and launch, solo</dd></div>
+          <div><dt>Built with</dt><dd>SwiftUI, Node/Express, Postgres on Railway, Claude API, ElevenLabs, FFmpeg, RevenueCat</dd></div>
+          <div><dt>Status</dt><dd>Live on the App Store</dd></div>
+          <div><dt>Links</dt><dd><a href="https://apps.apple.com/app/dozu-personalized-hypnosis/id6788900933">App Store</a> · <a href="https://dozuapp.com">dozuapp.com</a></dd></div>
+        </dl>
+        <p class="case__lead">At bedtime, a questionnaire is a lot to ask. I put the prompt, voice and ending on <strong>one screen</strong> so someone can describe what’s on their mind and get a personalized hypnosis session or sleep story without a setup wizard.</p>
+      </header>
+
+      <div class="grid plates">
+        <figure class="phone">
+          <div class="shot"><video src="images/dozu-screen.mp4" poster="images/dozu-screen.webp" width="376" height="750" muted loop playsinline autoplay preload="metadata" aria-label="Dozu on iPhone: a session made from a prompt, composed, then playing."></video></div>
+          <div class="phone__ctl"><button type="button" class="link-btn" data-video-toggle aria-pressed="false"><svg aria-hidden="true"><use href="#i-pause"/></svg><span>Pause video</span></button></div>
+          <figcaption><b>Fig. 1.1</b> Screen recording: from prompt to player.</figcaption>
+        </figure>
+        <div class="trio">
+          <figure><div class="shot"><img src="images/dozu-01-hypnosis.webp" width="640" height="1391" alt="Dozu App Store screen: hypnosis made from your words, showing the Create screen." loading="lazy"></div><figcaption><b>1.2</b> Create</figcaption></figure>
+          <figure><div class="shot"><img src="images/dozu-02-sleep-stories.webp" width="640" height="1391" alt="Dozu App Store screen: sleep stories, showing the player with illustrated cover art." loading="lazy"></div><figcaption><b>1.3</b> Player</figcaption></figure>
+          <figure><div class="shot"><img src="images/dozu-03-never-twice.webp" width="640" height="1391" alt="Dozu App Store screen: never the same twice, showing the writing, voicing and mixing progress steps." loading="lazy"></div><figcaption><b>1.4</b> Progress</figcaption></figure>
+        </div>
+
+        <div class="pipe">
+          <h3>From text to audio</h3>
+          <p>I check the request before generation and screen the script before sending it to the voice service. The three safety stages appear in red.</p>
+          <ol>
+            <li><b>Your words</b>What's on your mind, how it should end, whose voice<svg aria-hidden="true"><use href="#i-next"/></svg></li>
+            <li class="safe"><b>Intent check</b>A classifier reads the request first<svg aria-hidden="true"><use href="#i-next"/></svg></li>
+            <li class="safe"><b>Script</b>Claude API writes it inside guardrails<svg aria-hidden="true"><use href="#i-next"/></svg></li>
+            <li class="safe"><b>Screen</b>The finished script is checked again<svg aria-hidden="true"><use href="#i-next"/></svg></li>
+            <li><b>Voice</b>ElevenLabs reads it aloud<svg aria-hidden="true"><use href="#i-next"/></svg></li>
+            <li><b>Mix</b>FFmpeg stitches voice and music, then it plays</li>
+          </ol>
+        </div>
+
+        <figure class="wide" style="margin-top:clamp(24px,3vw,40px)">
+          <div class="shot"><img src="images/dozu-site-2x.webp" width="2400" height="1500" alt="dozuapp.com home page: made from your own words, never the same twice." loading="lazy"></div>
+          <figcaption><b>Fig. 1.5</b> <span><a href="https://dozuapp.com">dozuapp.com</a>, designed and built to send people to the App Store.</span></figcaption>
+        </figure>
+      </div>
+    <a class="back" href="#work">All projects ↑</a></article>
+
+    <!-- 02 TSSI -->
+    <article class="case wrap" id="tssi" aria-labelledby="tssi-title">
+      <header class="grid case__head">
+        <span class="num case__num">02</span>
+        <h2 class="case__title" id="tssi-title">TSSI <span>Semiconductor test software</span></h2>
+        <dl class="facts">
+          <div><dt>Role</dt><dd>UX/UI designer</dd></div>
+          <div><dt>Years</dt><dd>2021–2026</dd></div>
+            <div><dt>Work</dt><dd>Website redesign, Three.js chip component, 3D and promo video, internal tools</dd></div>
+        </dl>
+        <p class="case__lead">Engineers need to know what a conversion will cost and whether the output is usable. I designed a workflow that lets them <strong>check the results before paying.</strong> I also redesigned the company website and built its interactive chip animation in Three.js.</p>
+      </header>
+      <div class="grid plates">
+        <figure class="wide">
+          <div class="shot"><video src="images/tssi-site-hero.mp4" poster="images/tssi-site-hero.webp" width="1440" height="746" muted loop playsinline autoplay preload="metadata" aria-label="The redesigned TSSI homepage: Design and Test, connected, beside a slowly turning wireframe chip."></video></div>
+          <div class="cap-row">
+            <figcaption><b>Fig. 2.1</b> The redesigned homepage. The chip is a live Three.js component, not a video on the real site.</figcaption>
+            <button type="button" class="link-btn" data-video-toggle aria-pressed="false"><svg aria-hidden="true"><use href="#i-pause"/></svg><span>Pause video</span></button>
+          </div>
+        </figure>
+        <figure class="phone-still">
+          <div class="shot"><img src="images/tssi-site-phone.webp" width="780" height="1688" alt="The redesigned TSSI homepage at phone width, with the headline, buttons and the wireframe chip below." loading="lazy"></div>
+          <figcaption><b>Fig. 2.2</b> The same page at phone width.</figcaption>
+        </figure>
+        <div class="tabs">
+          <div class="sub">
+            <h3>Why the converter takes four steps</h3>
+            <p>A wrong template can spoil a batch. Each file gets its own template and a free preview. Only the files selected for download are billed.</p>
+          </div>
+          <div class="tabs__list" role="tablist" aria-label="Pattern converter steps" data-tabs="tssi">
+            <button type="button" role="tab" id="t1" aria-controls="p1" aria-selected="true"><span>2.3</span>Upload</button>
+            <button type="button" role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1"><span>2.4</span>Templates</button>
+            <button type="button" role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1"><span>2.5</span>Preview</button>
+            <button type="button" role="tab" id="t4" aria-controls="p4" aria-selected="false" tabindex="-1"><span>2.6</span>Download</button>
+          </div>
+          <div data-panels="tssi">
+            <figure role="tabpanel" id="p1" aria-labelledby="t1" tabindex="0"><div class="shot"><img src="images/tssi-step-1.webp" width="2430" height="1560" alt="Converter step 1: upload files and choose an output format, with token cost by file size." loading="lazy"></div><figcaption>The price by file size shows before you start.</figcaption></figure>
+            <figure role="tabpanel" id="p2" aria-labelledby="t2" tabindex="0"><div class="shot"><img src="images/tssi-step-2.webp" width="2430" height="1560" alt="Converter step 2: select files and give each one a template." loading="lazy"></div><figcaption>Each file gets its own template.</figcaption></figure>
+            <figure role="tabpanel" id="p3" aria-labelledby="t3" tabindex="0"><div class="shot"><img src="images/tssi-step-3.webp" width="2430" height="1560" alt="Converter step 3: preview results with a conversion log." loading="lazy"></div><figcaption>Check the output and the log before paying. Previewing is free.</figcaption></figure>
+            <figure role="tabpanel" id="p4" aria-labelledby="t4" tabindex="0"><div class="shot"><img src="images/tssi-step-4.webp" width="2430" height="1560" alt="Converter step 4: download converted files, with token balance before and after." loading="lazy"></div><figcaption>Download only the files you want; only those are charged.</figcaption></figure>
+          </div>
+        </div>
+      </div>
+    <a class="back" href="#work">All projects ↑</a></article>
+
+    <!-- 03 Guided Prayer -->
+    <article class="case wrap" id="rosary" aria-labelledby="rosary-title">
+      <header class="grid case__head">
+        <span class="num case__num">03</span>
+        <h2 class="case__title" id="rosary-title">Guided Prayer</h2>
+        <dl class="facts">
+          <div><dt>Role</dt><dd>Design, 3D, build and launch, solo</dd></div>
+          <div><dt>Built with</dt><dd>SwiftUI, scripted Blender geometry</dd></div>
+          <div><dt>Status</dt><dd>Live on the App Store</dd></div>
+          <div><dt>Links</dt><dd><a href="https://apps.apple.com/us/app/guided-prayer-the-rosary/id6827837080">App Store</a> · <a href="https://guidedrosary.app">guidedrosary.app</a></dd></div>
+        </dl>
+        <p class="case__lead">How do you follow a rosary without watching a screen? I paired <strong>spoken prayers with a single illuminated bead</strong> so listeners can look away and find their place again. I scripted the bead geometry in Blender and built the app in SwiftUI.</p>
+      </header>
+      <div class="grid plates">
+        <div class="trio trio--half">
+          <figure><div class="shot"><img src="images/rosary-01.webp" width="600" height="1304" alt="Guided Prayer App Store screen: pray the Rosary, beautifully, with a 3D crucifix and beads." loading="lazy"></div><figcaption><b>3.1</b> Pray</figcaption></figure>
+          <figure><div class="shot"><img src="images/rosary-03.webp" width="600" height="1304" alt="Guided Prayer App Store screen: choose your rosary, in stone, wood and gold-veined styles." loading="lazy"></div><figcaption><b>3.2</b> Styles</figcaption></figure>
+          <figure><div class="shot"><img src="images/rosary-05.webp" width="600" height="1304" alt="Guided Prayer App Store screen: every prayer fully voiced, with a Pray aloud button." loading="lazy"></div><figcaption><b>3.3</b> Voiced</figcaption></figure>
+        </div>
+        <figure class="half" style="align-self:end">
+          <div class="shot"><img src="images/rosary-site-2x.webp" width="2400" height="1500" alt="guidedrosary.app home page: the Rosary, beautifully guided, beside a full 3D rosary with one glowing bead." loading="lazy"></div>
+          <figcaption><b>Fig. 3.4</b> <span><a href="https://guidedrosary.app">guidedrosary.app</a>. The rosary moves on its own; tap it to set the pace.</span></figcaption>
+        </figure>
+      </div>
+    <a class="back" href="#work">All projects ↑</a></article>
+
+
+<article class="case wrap" id="phidx" aria-labelledby="phidx-title">
+<header class="grid case__head">
+<span class="num case__num">04</span>
+<h2 class="case__title" id="phidx-title">PhiDX</h2>
+<dl class="facts">
+<div><dt>Role</dt><dd>Graphic designer</dd></div>
+<div><dt>Deliverable</dt><dd>Custom logo</dd></div>
+<div><dt>Audience</dt><dd>164K subscribers on YouTube</dd></div>
+<div><dt>Creator</dt><dd><a href="https://www.youtube.com/PhiDXGames">YouTube</a> · <a href="https://www.twitch.tv/phidx">Twitch</a></dd></div>
+</dl>
+<p class="case__lead">I designed the logo for <strong>PhiDX</strong>, a YouTuber and streamer who won Best Fighting Game Streamer at The Streamer Awards.</p>
+</header>
+<figure class="logo-art"><img loading="lazy" width="2048" height="926" src="images/phidx.webp" alt="PhiDX logo with white PHI lettering, a cyan-to-blue DX and a white sword. The footer lists Twitch phidx, YouTube PhiDXGames and X @PhiDXGames."></figure>
+<a class="back" href="#work">All projects ↑</a></article>
+    <!-- Toolkit -->
+    <section class="kit wrap" aria-labelledby="kit-title">
+      <div class="sec-head"><h2 id="kit-title">Skills &amp; tools</h2></div>
+      <dl>
+        <div><dt>Product &amp; graphic design</dt><dd>Figma, Photoshop, Illustrator</dd></div>
+        <div><dt>Motion and 3D</dt><dd>After Effects, Premiere Pro, Blender, Fusion 360</dd></div>
+        <div><dt>Build</dt><dd>SwiftUI, Xcode, HTML, CSS, JavaScript, Three.js, Node.js, Express, PostgreSQL</dd></div>
+        <div><dt>Deployment &amp; hosting</dt><dd>Cloudflare, Railway</dd></div>
+        <div><dt>AI</dt><dd>Claude and the Claude API, ElevenLabs, ComfyUI, Stable Diffusion, MiniMax</dd></div>
+      </dl>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <h2 id="contact-title">Let’s work together.</h2>
+        <div class="grid contact__grid">
+          <p class="contact__lead">I’m available for remote product design and development work. Email me about your team, the role or a project you have in mind.</p>
+          <dl class="facts">
+            <div><dt>Email</dt><dd class="address"><a href="mailto:daylen@daylenwheeler.com">daylen@daylenwheeler.com</a><button type="button" class="copy" data-copy="daylen@daylenwheeler.com" hidden>Copy</button><span class="copy__status" role="status"></span></dd></div>
+            <div><dt>Open to</dt><dd>Remote design and development opportunities</dd></div>
+            <div><dt>Where</dt><dd>Hillsboro, Oregon · Pacific Time</dd></div>
+          </dl>
+          <div class="contact__act">
+            <a class="btn" href="mailto:daylen@daylenwheeler.com">Email me</a>
+            <a class="btn btn--line" href="daylen-wheeler-resume.pdf" type="application/pdf" target="_blank" rel="noopener">Résumé <small>PDF</small></a>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
+
+  <footer class="foot wrap">
+    <div class="grid">
+      <p class="foot__sign">Thanks for reading this far.<br>Daylen</p>
+      <ul>
+        <li><a href="https://dozuapp.com">dozuapp.com</a></li>
+        <li><a href="https://guidedrosary.app">guidedrosary.app</a></li>
+        <li><a href="https://www.youtube.com/@dozuapp">Dozu on YouTube</a></li>
+        <li><a href="https://x.com/dozuapp">Dozu on X</a></li>
+        <li><a href="https://www.youtube.com/@GuidedRosary">Guided Prayer on YouTube</a></li>
+        <li><a href="daylen-wheeler-resume.pdf" type="application/pdf" target="_blank" rel="noopener">Résumé (PDF)</a></li>
+      </ul>
+      <p class="foot__legal">© 2026 Daylen Wheeler.<br>Apps published by Unbreakable LLC.</p>
+    </div>
+  </footer>
+
+  <script src="js/portfolio-tabs.js" defer></script>
+  <script src="js/portfolio-copy.js" defer></script>
+  <script src="js/portfolio-site.js" defer></script>
 </body>
 </html>
