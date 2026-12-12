@@ -4,11 +4,22 @@ Daylen Wheeler's portfolio site. Its job: get him hired for remote growth/design
 
 ## Stack and deploy
 
-- Static HTML/CSS/JS in `public/`, served by Express (`server.js`). Clean URLs: `public/dozu.html` serves at `/dozu`.
-- Hosted on Railway. Pushing to `main` on GitHub (deedubbelyuu/daylenwheeler-site) auto-deploys.
-- Domain daylenwheeler.com (registered at Namecheap; DNS planned through Cloudflare, records set to "DNS only").
-- Windows machine. Run locally with `npm install` then `npm run dev` (http://localhost:3000).
+- Static HTML/CSS/JS in `public/`. No server code runs in production.
+- Hosted on Cloudflare as a Worker (`daylenwheeler-site`) that serves only static assets. The config is `wrangler.jsonc` in the repo root:
+  - It serves `./public`.
+  - Missing pages get `public/404.html`.
+  - URLs are clean: `public/dozu.html` serves at `/dozu`.
+- Cloudflare's GitHub integration watches `main` on GitHub (deedubbelyuu/daylenwheeler-site). Every push builds and deploys in about 30 seconds.
+- Test address: https://daylenwheeler-site.deedubbelyuu.workers.dev
+- Domain: daylenwheeler.com.
+  - Registered at Namecheap. The nameservers point to Cloudflare, and Cloudflare handles the DNS.
+  - www.daylenwheeler.com redirects with a 301 to the root domain.
+- Email: daylen@daylenwheeler.com forwards to Daylen's iCloud through Cloudflare Email Routing.
+- Windows machine. Preview locally with `npx wrangler dev`, then open http://localhost:8787.
 - Ask before every `git push`: it publishes to the live site.
+- Railway is retired.
+  - `package.json` and `daylenwheeler-site/server.js` are leftovers from the old Express setup on Railway. Cloudflare doesn't use them.
+  - Don't move hosting back to Railway or add server code without asking.
 
 ## Design skills: who does what
 
@@ -21,20 +32,24 @@ Where the two disagree on a visual rule, follow Hallmark's Floor. Where either o
 
 ## Hard rules
 
-- Never invent numbers, testimonials, client logos or results. No Dozu/rosary app metrics are cleared yet. The "30% traffic" TSSI figure is unconfirmed: don't use it.
+- Never invent numbers, testimonials, client logos or results. No Dozu/rosary app metrics are cleared yet.
+- The "30% traffic" TSSI figure is unconfirmed. Don't use it anywhere: not on the site, and not in the résumé PDF.
+- Never put Daylen's phone number or home address on anything public, including the site and `public/daylen-wheeler-resume.pdf`. The repo is public too.
+- HighQ Semi stays on the résumé PDF but off the site.
 - Label ad concepts as spec/concept work until they've actually run.
 - Daylen prefers complete files over diffs, and direct, honest feedback over encouragement.
 
-## Latest (Dec 9, 2026): read HANDOFF.md first
-
-Daylen chose the **Vantage** redesign (`public/vantage.html`, served at `/vantage`). HANDOFF.md has its files, the empty slots, the open issues (including a likely broken `server.js` location) and the next steps. The status below is from Dec 8 and is partly out of date.
-
-## Status (Dec 8, 2026)
+## Status (Dec 11, 2026)
 
 Done:
-- Starter site live on Railway: placeholder "coming soon" page in `public/index.html`. It will be replaced. Note: its uppercase tracked "Portfolio coming soon" label breaks Hallmark's Floor rule 9.
-- Domain bought. Cloudflare DNS setup may still be in progress.
+- The portfolio homepage (v5) is live at https://daylenwheeler.com. Its files are in `public/`: `index.html`, `css/portfolio.css`, `js/portfolio-*.js`, `fonts/`, `images/` and `daylen-wheeler-resume.pdf`.
+- Hosting moved from Railway to Cloudflare. DNS, the www redirect and email routing are set up (see Stack and deploy).
 - PRODUCT.md written.
+
+Open:
+- TSSI caption says the chip is live "on the real site". Confirm the redesign actually launched.
+- Unbreakable LLC has no start date in Experience.
+- Confirm the TSSI name: "Test System Strategies" or "Test Systems Strategies".
 
 Hallmark's "ask once" is half answered:
 - Audience: hiring managers for growth/design roles (Legion Health, micro1).
@@ -62,7 +77,7 @@ To gather it:
 2. Get the tone answer, then run Hallmark's deal and show the three themes.
 3. Build in this order:
    a. A Dozu ad set (Meta/TikTok sizes, including one short MiniMax video ad), labeled as concepts. This covers Legion's paid-creative requirement, the biggest remaining gap. No new Dozu landing page: dozuapp.com already is one.
-   b. Portfolio homepage with the Dozu case study first (app + dozuapp.com + ad set), then the rosary app (app + guidedrosary.app), then TSSI.
+   b. Portfolio homepage with the Dozu case study first (app + dozuapp.com + ad set), then the rosary app (app + guidedrosary.app), then TSSI. (Done and live Dec 11, 2026, without the ad set. Add the ad set to the Dozu case study once it's made.)
    c. About, resume, and Apps (Unbreakable LLC).
 4. Impeccable critique + audit pass on each page.
 5. Apply to Legion Health (target within 7–10 days of Dec 8), then micro1.

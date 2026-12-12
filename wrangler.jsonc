@@ -1,0 +1,15 @@
+// Cloudflare Workers config for daylenwheeler.com.
+// Serves everything in public/ as a static site. No server code runs.
+// Pushing to main on GitHub triggers a Cloudflare build and deploy.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "daylenwheeler-site",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public",
+    // Serves public/404.html for any missing page.
+    "not_found_handling": "404-page",
+    // Clean URLs: public/dozu.html is served at /dozu.
+    "html_handling": "auto-trailing-slash"
+  }
+}
