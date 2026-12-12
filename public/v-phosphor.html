@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en" data-bg="flow">
+<head>
+  <meta charset="UTF-8">
+  <meta name="color-scheme" content="dark">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daylen Wheeler, one designer with two live iOS apps</title>
+  <meta name="description" content="Daylen Wheeler designed, built and launched two iOS apps and the sites that sell them, and designs interfaces for TSSI.">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Martian+Mono:wdth,wght@75..112.5,400..700&display=swap" rel="stylesheet">
+  <script src="js/bg.js" defer></script>
+  <link rel="stylesheet" href="css/v-phosphor.css">
+</head>
+<body>
+  <canvas class="bg" aria-hidden="true"></canvas>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="masthead">
+    <div class="container">
+      <a class="masthead__link" href="#work">Work</a>
+      <a class="wordmark" href="/" aria-label="Daylen Wheeler, home">Daylen Wheeler</a>
+      <a class="masthead__link masthead__link--end" href="#contact">Email</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero container grid" aria-labelledby="hero-title">
+      <div class="hero__text">
+        <h1 id="hero-title">One designer, two live iOS apps.</h1>
+        <p class="lead">Designed, built and launched alone, with the sites that sell them.</p>
+        <a class="btn" href="#contact">Email me</a>
+        <ul class="index" id="work" aria-label="Projects">
+          <li><a href="#dozu" data-project="dozu"><span class="index__name">Dozu</span><span class="index__part">iOS app and site</span></a></li>
+          <li><a href="#rosary" data-project="rosary"><span class="index__name">Guided Prayer: The Rosary</span><span class="index__part">iOS app and site</span></a></li>
+          <li><a href="#tssi" data-project="tssi"><span class="index__name">TSSI</span><span class="index__part">UX and UI since 2021</span></a></li>
+        </ul>
+      </div>
+      <div class="preview" data-show="dozu">
+        <figure data-project="dozu" data-slot="hero-dozu" data-kind="product" data-alt="Dozu App Store screenshot: a session made from the user's own words">
+          <img src="images/hero-dozu.webp" width="1024" height="1280" alt="Dozu on iPhone: “What’s on your mind?” answered with “My mind replays every awkward conversation the second I lie down.”" fetchpriority="high">
+        </figure>
+        <figure data-project="rosary" data-slot="hero-rosary" data-kind="product" data-alt="Guided Prayer App Store screenshot: the 3D rosary over the prayer screen">
+          <img src="images/hero-rosary.webp" width="1024" height="1280" alt="Guided Prayer: The Rosary on iPhone, a 3D rosary over the Hail Mary." loading="lazy">
+        </figure>
+        <figure data-project="tssi" data-slot="hero-tssi" data-kind="product" data-alt="TSSI pattern converter, upload step">
+          <img src="images/hero-tssi.webp" width="1024" height="1280" alt="TSSI pattern converter: upload files and choose an output format, priced by file size." loading="lazy">
+        </figure>
+      </div>
+    </section>
+
+    <section class="section" id="dozu" aria-labelledby="dozu-title">
+      <div class="container">
+        <div class="head grid">
+          <h2 id="dozu-title">Can he ship a product alone?</h2>
+          <p class="lead">Yes. Dozu turns what you type into a hypnosis session or sleep story, and every part of it is mine.</p>
+        </div>
+        <figure class="showcase" data-slot="dozu-site" data-kind="product" data-alt="dozuapp.com home page at desktop width">
+          <img src="images/dozu-site.webp" width="2624" height="1476" alt="dozuapp.com: “Made from your own words. Never the same twice.”" loading="lazy">
+        </figure>
+        <p class="caption">dozuapp.com, the marketing site I designed and built.</p>
+        <div class="case__below grid">
+          <div class="shots">
+            <figure data-slot="dozu-shot-1" data-kind="product" data-alt="Dozu App Store screenshot 2"><img src="images/dozu-02-sleep-stories.webp" width="640" height="1391" alt="App Store screenshot: sleep stories." loading="lazy"></figure>
+            <figure data-slot="dozu-shot-2" data-kind="product" data-alt="Dozu App Store screenshot 3"><img src="images/dozu-03-never-twice.webp" width="640" height="1391" alt="App Store screenshot: Never the same twice, written fresh every time." loading="lazy"></figure>
+            <figure data-slot="dozu-shot-3" data-kind="product" data-alt="Dozu App Store screenshot 4"><img src="images/dozu-04-two-ways.webp" width="640" height="1391" alt="App Store screenshot: hypnosis or a sleep story." loading="lazy"></figure>
+          </div>
+          <dl class="path">
+            <div><dt>Design</dt><dd>The app’s screens, the App Store screenshots and dozuapp.com.</dd></div>
+            <div><dt>Build</dt><dd>SwiftUI on the phone. Node and Postgres on Railway, Claude writing each script, ElevenLabs voicing it.</dd></div>
+            <div><dt>Launch</dt><dd>The App Store listing, a sleep blog, YouTube and X.</dd></div>
+          </dl>
+          <p class="links">
+            <a href="https://dozuapp.com">Visit dozuapp.com</a>
+            <a href="https://apps.apple.com/app/dozu-personalized-hypnosis/id6788900933">See Dozu on the App Store</a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--l" id="rosary" aria-labelledby="rosary-title">
+      <div class="container">
+        <div class="head grid">
+          <h2 id="rosary-title">Does the craft hold up close?</h2>
+          <p class="lead">Guided Prayer: The Rosary, a candle-dark guide whose 3D beads are scripted Blender geometry.</p>
+        </div>
+      </div>
+      <ul class="rail" tabindex="0" aria-label="guidedrosary.app and the ten App Store screenshots">
+        <li><figure class="rail__site" data-slot="rosary-site" data-kind="product" data-alt="guidedrosary.app home page at desktop width"><img src="images/rosary-site.webp" width="2624" height="1476" alt="guidedrosary.app: “The Rosary, beautifully guided.”" loading="lazy"></figure></li>
+        <li><figure data-slot="rosary-1" data-kind="product" data-alt="Rosary App Store screenshot 1"><img src="images/rosary-01_pray_the_rosary.webp" width="600" height="1304" alt="Pray the Rosary, beautifully." loading="lazy"></figure></li>
+        <li><figure data-slot="rosary-2" data-kind="product" data-alt="Rosary App Store screenshot 2"><img src="images/rosary-02_every_mystery_illuminated.webp" width="600" height="1304" alt="Every Mystery illuminated." loading="lazy"></figure></li>
+        <li><figure data-slot="rosary-3" data-kind="product" data-alt="Rosary App Store screenshot 3"><img src="images/rosary-03_choose_your_rosary.webp" width="600" height="1304" alt="Choose your rosary." loading="lazy"></figure></li>
+        <li><figure data-slot="rosary-4" data-kind="product" data-alt="Rosary App Store screenshot 4"><img src="images/rosary-04_feel_every_bead.webp" width="600" height="1304" alt="Feel every bead." loading="lazy"></figure></li>
+        <li><figure data-slot="rosary-5" data-kind="product" data-alt="Rosary App Store screenshot 5"><img src="images/rosary-05_fully_voiced.webp" width="600" height="1304" alt="Fully voiced." loading="lazy"></figure></li>
+        <li><figure data-slot="rosary-6" data-kind="product" data-alt="Rosary App Store screenshot 6"><img src="images/rosary-06_latin.webp" width="600" height="1304" alt="Pray in Latin." loading="lazy"></figure></li>
+        <li><figure data-slot="rosary-7" data-kind="product" data-alt="Rosary App Store screenshot 7"><img src="images/rosary-07_prayer_library.webp" width="600" height="1304" alt="The prayer library." loading="lazy"></figure></li>
+        <li><figure data-slot="rosary-8" data-kind="product" data-alt="Rosary App Store screenshot 8"><img src="images/rosary-08_every_day.webp" width="600" height="1304" alt="Pray every day." loading="lazy"></figure></li>
+        <li><figure data-slot="rosary-9" data-kind="product" data-alt="Rosary App Store screenshot 9"><img src="images/rosary-09_gallery.webp" width="600" height="1304" alt="The painting gallery." loading="lazy"></figure></li>
+        <li><figure data-slot="rosary-10" data-kind="product" data-alt="Rosary App Store screenshot 10"><img src="images/rosary-10_just_prayer.webp" width="600" height="1304" alt="Just prayer." loading="lazy"></figure></li>
+      </ul>
+      <div class="container">
+        <p class="links">
+          <a href="https://guidedrosary.app">Visit guidedrosary.app</a>
+          <a href="https://apps.apple.com/us/app/guided-prayer-the-rosary/id6827837080">See it on the App Store</a>
+        </p>
+      </div>
+    </section>
+
+    <section class="section section--l" aria-labelledby="offer-title">
+      <div class="container offer grid">
+        <div class="head grid"><h2 id="offer-title">What would you hire him for?</h2></div>
+        <dl>
+          <div><dt>Landing pages</dt><dd>Designed and built from first sketch to a live page.</dd></div>
+          <div><dt>App Store listings</dt><dd>Screenshots and copy that explain an app at a glance.</dd></div>
+          <div><dt>Product interfaces</dt><dd>iPhone screens in SwiftUI, and dense web tools kept readable.</dd></div>
+          <div><dt>3D and AI</dt><dd>Blender renders, with Claude, ElevenLabs and MiniMax in the workflow.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="band" id="tssi" aria-labelledby="tssi-title">
+      <div class="container">
+        <div class="head grid">
+          <h2 id="tssi-title">Has he worked inside a company?</h2>
+          <p class="lead">Yes. I have designed for TSSI since 2021: their website, 3D work and tools like this pattern converter.</p>
+        </div>
+        <div class="switch grid" data-switch>
+          <div class="switch__tabs" role="tablist" aria-label="Pattern converter steps">
+            <button type="button" role="tab" id="t1" aria-controls="p1" aria-selected="true">Upload</button>
+            <button type="button" role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1">Templates</button>
+            <button type="button" role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1">Preview</button>
+            <button type="button" role="tab" id="t4" aria-controls="p4" aria-selected="false" tabindex="-1">Download</button>
+          </div>
+          <div class="switch__panels">
+            <figure role="tabpanel" id="p1" aria-labelledby="t1">
+              <div data-slot="tssi-1" data-kind="product" data-alt="Converter step 1"><img src="images/tssi-step-1.webp" width="2430" height="1560" alt="Upload files and choose an output format, with token cost by file size." loading="lazy"></div>
+              <figcaption>Upload files and pick the tester format. Cost scales with file size, shown before you start.</figcaption>
+            </figure>
+            <figure role="tabpanel" id="p2" aria-labelledby="t2">
+              <div data-slot="tssi-2" data-kind="product" data-alt="Converter step 2"><img src="images/tssi-step-2.webp" width="2430" height="1560" alt="Select files and give each one a template." loading="lazy"></div>
+              <figcaption>Give each file its own template.</figcaption>
+            </figure>
+            <figure role="tabpanel" id="p3" aria-labelledby="t3">
+              <div data-slot="tssi-3" data-kind="product" data-alt="Converter step 3"><img src="images/tssi-step-3.webp" width="2430" height="1560" alt="Preview results with a conversion log." loading="lazy"></div>
+              <figcaption>Check the output and the log before paying for anything.</figcaption>
+            </figure>
+            <figure role="tabpanel" id="p4" aria-labelledby="t4">
+              <div data-slot="tssi-4" data-kind="product" data-alt="Converter step 4"><img src="images/tssi-step-4.webp" width="2430" height="1560" alt="Download converted files." loading="lazy"></div>
+              <figcaption>Download only the files you want; tokens come off then. Sample files throughout.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="close" id="contact" aria-labelledby="contact-title">
+      <div class="container grid">
+        <h2 id="contact-title">How do you reach him?</h2>
+        <dl class="close__facts">
+          <div><dt>Email</dt><dd><span class="fill" data-fill="email">Address to come</span></dd></div>
+          <div><dt>Where</dt><dd>Hillsboro, Oregon</dd></div>
+          <div><dt>Hours</dt><dd>Pacific Time, remote</dd></div>
+        </dl>
+      </div>
+    </section>
+  </main>
+
+  <button class="bg-toggle" type="button" aria-pressed="false">Pause background</button>
+
+  <footer class="footer">
+    <div class="container">
+      <a class="footer__mark" href="/" aria-label="Daylen Wheeler, home">Daylen Wheeler</a>
+      <ul class="footer__links">
+        <li><a href="https://dozuapp.com">dozuapp.com</a></li>
+        <li><a href="https://guidedrosary.app">guidedrosary.app</a></li>
+        <li><a href="https://www.youtube.com/@dozuapp">Dozu on YouTube</a></li>
+        <li><a href="https://x.com/dozuapp">Dozu on X</a></li>
+        <li><a href="https://www.youtube.com/@GuidedRosary">Guided Rosary on YouTube</a></li>
+      </ul>
+      <p class="footer__legal">© 2026 Daylen Wheeler. The apps are published by Unbreakable LLC.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Hero preview follows the hovered or focused project.
+    const preview = document.querySelector('.preview');
+    document.querySelectorAll('.index a').forEach((a) => {
+      const show = () => {
+        preview.dataset.show = a.dataset.project;
+        document.querySelectorAll('.index a').forEach((b) => b.setAttribute('aria-current', String(b === a)));
+      };
+      a.addEventListener('pointerenter', show);
+      a.addEventListener('focus', show);
+    });
+
+    // Converter steps: tabs with arrow keys; without script every step shows in order.
+    document.querySelectorAll('[data-switch]').forEach((sw) => {
+      const tabs = [...sw.querySelectorAll('[role="tab"]')];
+      const select = (t) => tabs.forEach((x) => {
+        const on = x === t;
+        x.setAttribute('aria-selected', on);
+        x.tabIndex = on ? 0 : -1;
+        document.getElementById(x.getAttribute('aria-controls')).hidden = !on;
+      });
+      tabs.forEach((t, i) => {
+        t.addEventListener('click', () => select(t));
+        t.addEventListener('keydown', (e) => {
+          const d = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1 }[e.key];
+          if (!d) return;
+          e.preventDefault();
+          const n = tabs[(i + d + tabs.length) % tabs.length];
+          select(n); n.focus();
+        });
+      });
+      select(tabs[0]);
+    });
+  </script>
+  <script>window.hallmarkSlots = (m) => { for (const [k, v] of Object.entries(m)) { const s = document.querySelector(`[data-slot="${k}"]`); if (!s) continue; const im = new Image(); im.src = typeof v === 'string' ? v : v.src; im.alt = (typeof v === 'object' && v.alt) || s.dataset.alt || ''; s.querySelectorAll(':scope > img').forEach((o) => o.remove()); s.prepend(im); } };
+document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && !i.naturalWidth) i.remove(); else i.addEventListener('error', () => i.remove(), { once: true }); });</script>
+</body>
+</html>

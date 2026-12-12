@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daylen Wheeler, designed, built and shipped by one person</title>
+  <meta name="description" content="Daylen Wheeler designed, built and launched two iOS apps and the sites that sell them, and designs interfaces for TSSI.">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geologica:wght,SHRP@200..500,0..100&display=swap" rel="stylesheet">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/vantage/page.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <canvas class="ocean" aria-hidden="true"></canvas>
+
+  <header class="pill-nav">
+    <nav class="pill" aria-label="Main">
+      <a class="wordmark" href="/vantage" aria-label="Daylen Wheeler, home">Daylen Wheeler</a>
+      <a href="#design">Work</a>
+      <a href="#tssi">TSSI</a>
+      <a href="#approach">How I design</a>
+      <a class="pill__cta" href="#contact">Email</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <div class="dive">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <h1 id="hero-title">Designed, built and shipped by one person.</h1>
+          <p class="lead">Two live iOS apps, their sites, and interface work for TSSI.</p>
+          <div class="actions">
+            <a class="btn" href="#contact">Email me</a>
+            <a class="btn btn--line" href="#design">See the work</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="dive__rail">
+      <div class="container">
+        <figure class="cloud ticks dive__phone">
+          <div class="cloud__stage" id="phone">
+            <video class="cloud__screen" src="images/dozu-screen.mp4" poster="images/dozu-screen.webp" width="376" height="750" muted loop playsinline preload="auto" aria-label="Dozu on iPhone: a session made from a prompt, composed, then playing."></video>
+            <div class="cloud__site" aria-hidden="true"><img src="images/dozu-site-scroll.webp" width="376" height="3239" alt="" loading="lazy"><img src="images/rosary-site-scroll.webp" width="376" height="3235" alt="" loading="lazy"></div>
+            <canvas aria-hidden="true"></canvas>
+          </div>
+          <figcaption class="cloud__cap">
+            <span>Dozu on iPhone, from its App Store preview: a session from prompt to player.</span>
+            <button type="button" class="cloud__pause" aria-pressed="false">Pause video</button>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <section class="stage" id="design" aria-labelledby="design-title">
+      <div class="container stage__split">
+        <div class="stage__text">
+          <h2 id="design-title">1. Design</h2>
+          <p class="lead">Every screen in both apps, and the App Store screenshots that sell them.</p>
+          <p class="links"><a href="https://apps.apple.com/app/dozu-personalized-hypnosis/id6788900933">Dozu on the App Store</a> <a href="https://apps.apple.com/us/app/guided-prayer-the-rosary/id6827837080">Guided Prayer on the App Store</a></p>
+        </div>
+        <div class="panels">
+          <figure><div class="frame frame--panel" data-slot="dozu-1" data-kind="product" data-alt="Dozu App Store screenshot 1"><img src="images/dozu-01-hypnosis.webp" width="640" height="1391" alt="Dozu: hypnosis made from your words." loading="lazy"></div></figure>
+          <figure><div class="frame frame--panel" data-slot="dozu-2" data-kind="product" data-alt="Dozu App Store screenshot 2"><img src="images/dozu-02-sleep-stories.webp" width="640" height="1391" alt="Dozu: sleep stories." loading="lazy"></div></figure>
+          <figure><div class="frame frame--panel" data-slot="dozu-3" data-kind="product" data-alt="Dozu App Store screenshot 3"><img src="images/dozu-03-never-twice.webp" width="640" height="1391" alt="Dozu: never the same twice." loading="lazy"></div></figure>
+          <figure><div class="frame frame--panel" data-slot="rosary-1" data-kind="product" data-alt="Rosary App Store screenshot 1"><img src="images/rosary-01_pray_the_rosary.webp" width="600" height="1304" alt="Guided Prayer: pray the Rosary, beautifully." loading="lazy"></div></figure>
+          <figure><div class="frame frame--panel" data-slot="rosary-2" data-kind="product" data-alt="Rosary App Store screenshot 2"><img src="images/rosary-03_choose_your_rosary.webp" width="600" height="1304" alt="Guided Prayer: choose your rosary." loading="lazy"></div></figure>
+          <figure><div class="frame frame--panel" data-slot="rosary-3" data-kind="product" data-alt="Rosary App Store screenshot 3"><img src="images/rosary-05_fully_voiced.webp" width="600" height="1304" alt="Guided Prayer: fully voiced." loading="lazy"></div></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="stage stage--quiet" id="build" aria-labelledby="build-title">
+      <div class="container">
+        <div class="stage__head">
+          <h2 id="build-title">2. Build</h2>
+          <p class="lead">What runs under each app, all of it mine to keep running.</p>
+        </div>
+        <table class="log">
+          <thead><tr><th scope="col">Part</th><th scope="col">Made with</th><th scope="col">Used in</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Phone app</th><td>SwiftUI</td><td>Both apps</td></tr>
+            <tr><th scope="row">Server</th><td>Node and Express, Postgres, on Railway</td><td>Dozu</td></tr>
+            <tr><th scope="row">Scripts and voice</th><td>Claude API, ElevenLabs, FFmpeg stitching</td><td>Dozu</td></tr>
+            <tr><th scope="row">Safety</th><td>Intent classifier, script guardrails, output screener</td><td>Dozu</td></tr>
+            <tr><th scope="row">Payments</th><td>RevenueCat, Sign in with Apple</td><td>Dozu</td></tr>
+            <tr><th scope="row">3D rosary</th><td>Scripted Blender geometry</td><td>Guided Prayer</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="stage" id="launch" aria-labelledby="launch-title">
+      <div class="container">
+        <div class="stage__head">
+          <h2 id="launch-title">3. Launch</h2>
+          <p class="lead">A marketing site for each app, designed and built to send people to the App Store.</p>
+        </div>
+        <div class="sites">
+          <figure>
+            <div class="frame frame--site" data-slot="dozu-site" data-kind="product" data-alt="dozuapp.com home page at desktop width"><img src="images/dozu-site-2x.webp" width="2400" height="1500" alt="dozuapp.com: “Made from your own words. Never the same twice.”" loading="lazy"></div>
+            <figcaption><a href="https://dozuapp.com">dozuapp.com</a>, with a sleep blog, YouTube and X behind it.</figcaption>
+          </figure>
+          <figure>
+            <div class="frame frame--site" data-slot="rosary-site" data-kind="product" data-alt="guidedrosary.app home page at desktop width"><img src="images/rosary-site-2x.webp" width="2400" height="1500" alt="guidedrosary.app: “The Rosary, beautifully guided.”" loading="lazy"></div>
+            <figcaption><a href="https://guidedrosary.app">guidedrosary.app</a>, and a YouTube channel.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    </div>
+
+    <section class="stage stage--quiet" id="tssi" aria-labelledby="tssi-title">
+      <div class="container">
+        <div class="stage__head">
+          <h2 id="tssi-title">Inside a company: TSSI</h2>
+          <p class="lead">Interface design for Test System Strategies since 2021: the website, 3D work and tools like this pattern converter.</p>
+        </div>
+        <div class="tssi">
+          <div class="tssi__tabs" role="tablist" aria-label="Pattern converter steps" data-tabs="tssi">
+            <button type="button" role="tab" id="t1" aria-controls="p1" aria-selected="true">Upload</button>
+            <button type="button" role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1">Templates</button>
+            <button type="button" role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1">Preview</button>
+            <button type="button" role="tab" id="t4" aria-controls="p4" aria-selected="false" tabindex="-1">Download</button>
+          </div>
+          <div class="tssi__panes" data-panels="tssi">
+            <figure role="tabpanel" id="p1" aria-labelledby="t1"><div class="frame frame--app" data-slot="tssi-1" data-kind="product" data-alt="Converter step 1"><img src="images/tssi-step-1.webp" width="2430" height="1560" alt="Upload files and choose an output format, with token cost by file size." loading="lazy"></div><figcaption>Cost by file size shows before you start.</figcaption></figure>
+            <figure role="tabpanel" id="p2" aria-labelledby="t2"><div class="frame frame--app" data-slot="tssi-2" data-kind="product" data-alt="Converter step 2"><img src="images/tssi-step-2.webp" width="2430" height="1560" alt="Select files and give each one a template." loading="lazy"></div><figcaption>Each file gets its own template.</figcaption></figure>
+            <figure role="tabpanel" id="p3" aria-labelledby="t3"><div class="frame frame--app" data-slot="tssi-3" data-kind="product" data-alt="Converter step 3"><img src="images/tssi-step-3.webp" width="2430" height="1560" alt="Preview results with a conversion log." loading="lazy"></div><figcaption>Check the output and the log before paying.</figcaption></figure>
+            <figure role="tabpanel" id="p4" aria-labelledby="t4"><div class="frame frame--app" data-slot="tssi-4" data-kind="product" data-alt="Converter step 4"><img src="images/tssi-step-4.webp" width="2430" height="1560" alt="Download converted files." loading="lazy"></div><figcaption>Download only the files you want.</figcaption></figure>
+          </div>
+        </div>
+        <figure class="tssi__render">
+          <div class="frame frame--wide" data-slot="tssi-3d" data-kind="product" data-alt="TSSI logo rendered in 3D"><img src="images/tssi-3d.webp" width="1920" height="1080" alt="The TSSI logo as a 3D render, lime letters with pearl sides." loading="lazy"></div>
+          <figcaption>The TSSI mark, rendered in 3D for the site and the promo video.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="stage" id="approach" aria-labelledby="approach-title">
+      <div class="container">
+        <div class="stage__head">
+          <h2 id="approach-title">How I design</h2>
+          <p class="lead">Three rules I hold every screen to, and where you can see each one above.</p>
+        </div>
+        <ol class="rules">
+          <li class="rule" data-rule>
+            <div class="rule__fig ticks" aria-hidden="true">
+              <div class="fig-steps">
+                <span class="fig-steps__cut"></span><span class="fig-steps__cut"></span><span class="fig-steps__cut"></span><span class="fig-steps__cut"></span><span class="fig-steps__keep"><i>1 screen</i></span>
+              </div>
+            </div>
+            <div class="rule__text">
+              <p class="rule__num">01</p>
+              <h3>Every step has to earn its place.</h3>
+              <p>I count what stands between what someone wants and getting it, then cut. In Dozu, going from what's on your mind to a session written for you takes one screen.</p>
+              <p>Cutting isn't the goal on its own. The TSSI converter keeps four steps because each one stops a costly mistake: the price shows before you start, and you check the output before you pay.</p>
+              <p class="links"><a href="#design">Dozu's screens</a> <a href="#tssi">The TSSI converter</a></p>
+            </div>
+          </li>
+          <li class="rule" data-rule>
+            <div class="rule__fig ticks" aria-hidden="true">
+              <div class="fig-path">
+                <span class="fig-path__line"><span class="fig-path__fill"></span></span>
+                <span class="fig-path__node"><b>Design</b></span><span class="fig-path__node"><b>Build</b></span><span class="fig-path__node"><b>Launch</b></span>
+              </div>
+            </div>
+            <div class="rule__text">
+              <p class="rule__num">02</p>
+              <h3>Design it, build it, ship it.</h3>
+              <p>I carry an idea from the first screen to the App Store and the site that sells it, so nothing gets lost in a handoff. Both apps went the whole way with one person.</p>
+              <p class="links"><a href="#design">1. Design</a> <a href="#build">2. Build</a> <a href="#launch">3. Launch</a></p>
+            </div>
+          </li>
+          <li class="rule" data-rule>
+            <div class="rule__fig ticks" aria-hidden="true">
+              <svg class="fig-calm" viewBox="0 0 320 120">
+                <path class="fig-calm__rough" d="M0 60 L14 34 L26 88 L40 22 L52 96 L66 30 L78 84 L92 40 L104 78 L118 46 L130 70 L144 52 L160 62 L176 56 L192 62 L208 58 L224 61 L240 59 L256 60 L272 60 L288 60 L304 60 L320 60"/>
+                <path class="fig-calm__smooth" pathLength="1" d="M0 60 C 40 38, 80 38, 120 60 S 200 82, 240 60 S 300 46, 320 60"/>
+              </svg>
+            </div>
+            <div class="rule__text">
+              <p class="rule__num">03</p>
+              <h3>Design for the state people arrive in.</h3>
+              <p>My degree is in psychology. People open a sleep app tired and wound up, and a prayer app looking for quiet. So Dozu's player dims itself, and the rosary app lights one bead at a time in a candle-dark room.</p>
+              <p class="links"><a href="#design">See both apps</a></p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="close" id="contact" aria-labelledby="contact-title">
+      <div class="container close__grid">
+        <div class="close__text">
+          <h2 id="contact-title">Write to me</h2>
+          <p class="lead">I publish my apps through Unbreakable LLC and take remote design work alongside them.</p>
+          <dl class="facts">
+            <div><dt>Email</dt><dd><span class="fill" data-fill="email">Address to come</span></dd></div>
+            <div><dt>Where</dt><dd>Hillsboro, Oregon</dd></div>
+            <div><dt>Hours</dt><dd>Pacific Time, remote</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <p class="signoff">Thanks for reading this far.<br>Daylen</p>
+      <ul class="footer__links">
+        <li><a href="https://dozuapp.com">dozuapp.com</a></li>
+        <li><a href="https://guidedrosary.app">guidedrosary.app</a></li>
+        <li><a href="https://www.youtube.com/@dozuapp">Dozu on YouTube</a></li>
+        <li><a href="https://x.com/dozuapp">Dozu on X</a></li>
+        <li><a href="https://www.youtube.com/@GuidedRosary">Guided Rosary on YouTube</a></li>
+      </ul>
+      <p class="legal">© 2026 Daylen Wheeler. The apps are published by Unbreakable LLC.</p>
+    </div>
+  </footer>
+
+  <button type="button" class="ocean-toggle" aria-pressed="false" hidden>Pause ocean</button>
+  <script src="js/tabs.js" defer></script>
+  <script src="js/phone.js" defer></script>
+  <script src="js/ocean.js" defer></script>
+  <script src="js/approach.js" defer></script>
+  <script>window.hallmarkSlots = (m) => { for (const [k, v] of Object.entries(m)) { const s = document.querySelector(`[data-slot="${k}"]`); if (!s) continue; const im = new Image(); im.src = typeof v === 'string' ? v : v.src; im.alt = (typeof v === 'object' && v.alt) || s.dataset.alt || ''; s.querySelectorAll(':scope > img').forEach((o) => o.remove()); s.prepend(im); } };
+document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && !i.naturalWidth) i.remove(); else i.addEventListener('error', () => i.remove(), { once: true }); });</script>
+</body>
+</html>

@@ -25,6 +25,10 @@ Where the two disagree on a visual rule, follow Hallmark's Floor. Where either o
 - Label ad concepts as spec/concept work until they've actually run.
 - Daylen prefers complete files over diffs, and direct, honest feedback over encouragement.
 
+## Latest (Dec 9, 2026): read HANDOFF.md first
+
+Daylen chose the **Vantage** redesign (`public/vantage.html`, served at `/vantage`). HANDOFF.md has its files, the empty slots, the open issues (including a likely broken `server.js` location) and the next steps. The status below is from Dec 8 and is partly out of date.
+
 ## Status (Dec 8, 2026)
 
 Done:

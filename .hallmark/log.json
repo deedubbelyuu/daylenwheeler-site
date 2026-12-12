@@ -1,0 +1,149 @@
+[
+ {
+  "shape": "Split Studio",
+  "theme": "dusk",
+  "axes": "dark/grotesk-sans/cool",
+  "hero": "Poster",
+  "nav": "slab",
+  "footer": "mast",
+  "imagery": "photographs library 1, screenshots 13, 1 render, 8 empty slots",
+  "photos": [
+   "Vallee-brouillard.jpg"
+  ],
+  "entry": "drift",
+  "fingerprint": "split/dusk/poster/slab/mast/photo",
+  "sections": [
+   "Poster",
+   "Split",
+   "Split",
+   "Split",
+   "Split",
+   "Split",
+   "Split"
+  ],
+  "signature": "the projects as a run list in smoked glass over the hour",
+  "waived": [
+   "68",
+   "81",
+   "77"
+  ],
+  "prompt": "Portfolio for Daylen Wheeler, solo designer-builder of two live iOS apps; job hire; dark material; blank slots for ads, 3D and AI",
+  "mode": "build",
+  "date": "2026-12-09"
+ },
+ {
+  "shape": "Bento Grid",
+  "theme": "darkroom",
+  "axes": "dark/display-condensed/chromatic-amber",
+  "hero": "Ledge",
+  "nav": "edge-aligned",
+  "footer": "statement",
+  "imagery": "screenshots 13, 1 render, 10 empty slots",
+  "photos": [],
+  "entry": "none",
+  "fingerprint": "bento/darkroom/ledge/edge/statement/product",
+  "sections": [
+   "Ledge",
+   "Bento",
+   "Grid",
+   "Bento",
+   "Rows",
+   "Split"
+  ],
+  "signature": "every screen mounted whole on a grained well like a print",
+  "waived": [
+   "68",
+   "81"
+  ],
+  "prompt": "Portfolio for Daylen Wheeler, solo designer-builder of two live iOS apps; job hire; dark material; blank slots for ads, 3D and AI",
+  "mode": "build",
+  "date": "2026-12-09"
+ },
+ {
+  "shape": "Narrative Workflow",
+  "theme": "vantage",
+  "axes": "dark/grotesk-sans/chromatic-lime",
+  "hero": "Stage",
+  "nav": "floating pill",
+  "footer": "letter close",
+  "imagery": "screenshots 12, 1 render, point cloud, 10 empty slots",
+  "photos": [],
+  "entry": "none",
+  "fingerprint": "narrative/vantage/stage/pill/letter/product",
+  "sections": [
+   "Stage",
+   "Split",
+   "Table",
+   "Showcase",
+   "Grid",
+   "Switcher",
+   "Bento",
+   "Split"
+  ],
+  "signature": "the rosary as a turning point cloud, one bead lit per sweep",
+  "waived": [
+   "68",
+   "81"
+  ],
+  "prompt": "Portfolio for Daylen Wheeler, solo designer-builder of two live iOS apps; job hire; dark material; blank slots for ads, 3D and AI",
+  "mode": "build",
+  "date": "2026-12-09"
+ },
+ {
+  "shape": "Feature Stack",
+  "theme": "midnight",
+  "axes": "dark/grotesk-sans/cool",
+  "hero": "Corridor",
+  "nav": "slab",
+  "footer": "letter close",
+  "imagery": "screenshots 22, 1 render, 11 empty slots",
+  "photos": [],
+  "entry": "settle",
+  "fingerprint": "featurestack/midnight/corridor/slab/letter/product",
+  "sections": [
+   "Corridor",
+   "Pinned",
+   "Band",
+   "Pinned",
+   "Pinned",
+   "Bento",
+   "Rows",
+   "Split"
+  ],
+  "signature": "each case held in a still pane while its real screens scroll past whole",
+  "waived": [
+   "68",
+   "81"
+  ],
+  "prompt": "Portfolio for Daylen Wheeler, solo designer-builder of two live iOS apps; job hire; dark material; blank slots for ads, 3D and AI",
+  "mode": "build",
+  "date": "2026-12-09"
+ },
+ {
+  "shape": "Conversational FAQ",
+  "theme": "specimen",
+  "axes": "light/high-contrast-serif/cool",
+  "hero": "Index",
+  "nav": "masthead",
+  "footer": "mast",
+  "imagery": "screenshots 25 (capture.mjs, App Store listings), no photographs",
+  "photos": [],
+  "entry": "none",
+  "fingerprint": "faq/specimen/index/masthead/mast/product",
+  "sections": [
+   "Index",
+   "Showcase",
+   "Rail",
+   "Rows",
+   "Switcher",
+   "Statement"
+  ],
+  "signature": "three shipped products indexed on the first screen, the real screen of each held large beside the list",
+  "waived": [
+   "44c"
+  ],
+  "prompt": "Portfolio homepage for Daylen Wheeler, solo designer-builder of two iOS apps; job hire; tone editorial",
+  "date": "2026-12-09",
+  "mode": "build"
+ }
+]

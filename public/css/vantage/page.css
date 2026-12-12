@@ -1,0 +1,238 @@
+/* Hallmark · shape: Narrative Workflow · genre: modern-minimal · theme: Vantage (by request) · job: hire · draw: f84bf0
+ * hero: Stage (swapped from Corridor: the cloud stands beside the head, never under it) · nav: floating pill · footer: letter close · imagery: screenshots 12 (capture.mjs, App Store listings), 1 TSSI render, no empty slots (removed Dec 10 at Daylen's request) · signature: The Dive (overdrive, by request): the wireframe iPhone stays pinned beside the story from the hero to Launch, plays the Dozu footage, turns and comes apart into its stack in Build, scrolls the real sites in Launch · ground: a bird's-eye night ocean in scanlines bent by the swell (WebGL, by request), revealed as the black hero slides up, pans and climbs with scroll, pausable, still under reduced motion · vantage: object/steel
+ * axes: dark/grotesk-sans/chromatic-lime · posture: restrained · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P5 H4 E4 S5 R4 V5 · weakest: E, a canvas hero is the riskiest piece; it draws a still frame first, pauses off screen and stands still under reduced motion */
+/* How I design (added Dec 10): three rules, each with a figure that plays once on entering view (finite, so no pause control is needed) and rests in its end state without script or under reduced motion */
+@import url("./tokens.css");
+@import url("./base.css");
+
+:root { --panel-ratio: 640 / 1391; --nav-h: 88px; --pill-h: 56px; }
+
+[data-slot][data-kind="product"] { background: var(--color-slot); }
+[data-slot][data-kind="product"] > img { filter: none; object-position: 50% 0; }
+
+body { font-weight: 300; font-variation-settings: "SHRP" 0; font-size: 1.0625rem; }
+h1, h2, h3 { font-weight: var(--display-weight); font-variation-settings: "SHRP" 100; line-height: 1; }
+.lead { color: var(--color-ink-2); }
+figure { margin: 0; }
+figcaption { margin-top: var(--space-sm); font-size: var(--text-sm); font-weight: 400; color: var(--color-muted); }
+
+.skip { position: absolute; left: var(--space-md); top: calc(-1 * var(--space-3xl)); z-index: var(--z-toast); padding: var(--space-xs) var(--space-md); background: var(--color-accent); color: var(--color-accent-ink); }
+.skip:focus-visible { top: var(--space-md); }
+
+a { text-decoration-color: var(--color-rule-2); transition: text-decoration-color var(--dur-micro) var(--ease-out); }
+a:hover { text-decoration-color: var(--color-accent); }
+.links { display: flex; flex-wrap: wrap; gap: var(--space-xs) var(--space-xl); font-weight: 400; }
+
+.btn { display: inline-flex; align-items: center; min-height: 48px; padding: 0 var(--space-lg); border: 0; border-radius: var(--radius-pill); background: var(--color-accent); color: var(--color-accent-ink); font: 400 var(--text-md)/1 var(--font-body); text-decoration: none; white-space: nowrap; cursor: pointer; transition: background-color var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
+.btn:hover { background: var(--color-accent-hi); }
+.btn:active { transform: translateY(1px); }
+.btn:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; }
+.btn[aria-disabled="true"] { opacity: 0.55; cursor: not-allowed; transform: none; }
+.btn--line { background: transparent; color: var(--color-ink); box-shadow: inset 0 0 0 var(--rule-hair) var(--color-rule-2); }
+.btn--line:hover { background: var(--color-paper-2); }
+
+/* Corner ticks */
+.ticks { position: relative; }
+.ticks::before { content: ""; position: absolute; inset: 0; pointer-events: none; border: var(--rule-hair) solid var(--color-rule-2); -webkit-mask: conic-gradient(at var(--tick) var(--tick), transparent 75%, var(--color-ink) 0) 0 0 / calc(100% - var(--tick)) calc(100% - var(--tick)); mask: conic-gradient(at var(--tick) var(--tick), transparent 75%, var(--color-ink) 0) 0 0 / calc(100% - var(--tick)) calc(100% - var(--tick)); }
+
+/* Floating pill */
+.pill-nav { position: sticky; top: var(--space-md); z-index: var(--z-sticky-nav); display: flex; justify-content: center; padding-inline: var(--gutter); }
+.pill { display: flex; align-items: center; gap: var(--space-lg); min-height: var(--pill-h); padding: var(--space-2xs) var(--space-2xs) var(--space-2xs) var(--space-lg); border-radius: var(--radius-pill); background: color-mix(in oklab, var(--color-paper-2) 82%, transparent); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); box-shadow: inset 0 0 0 var(--rule-hair) var(--color-rule); }
+.pill a { padding-block: var(--space-xs); color: var(--color-ink-2); text-decoration: none; white-space: nowrap; }
+.pill a:hover { color: var(--color-ink); }
+.pill .wordmark { margin-right: var(--space-md); color: var(--color-ink); font-weight: 400; font-variation-settings: "SHRP" 100; }
+.pill .pill__cta { display: inline-flex; align-items: center; min-height: 44px; padding: 0 var(--space-lg); border-radius: var(--radius-pill); background: var(--color-paper-3); color: var(--color-ink); }
+.pill .pill__cta:hover { background: var(--color-rule-2); }
+
+/* Hero: Stage, the cloud beside the head */
+/* The black box: opaque, and reaching up behind the nav, so the ocean shows only once it slides away */
+.hero { position: relative; background: var(--color-paper); color: var(--color-ink); }
+.hero::before { content: ""; position: absolute; inset: auto 0 100% 0; height: 50svh; background: var(--color-paper); pointer-events: none; }
+.hero { display: grid; align-items: center; min-height: calc(100svh - var(--pill-h)); /* the nav sits in flow above it: together they fill exactly one screen */ padding-block: var(--space-lg) var(--space-xl); }
+.hero__grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-3xl); align-items: center; }
+.hero__text { display: grid; gap: var(--space-lg); justify-items: start; }
+.hero h1 { font-size: clamp(2.75rem, 4.4vw + 1rem, 5.25rem); }
+.actions { display: flex; flex-wrap: wrap; gap: var(--space-sm); margin-top: var(--space-xs); }
+.cloud { display: grid; grid-template-rows: minmax(0, 1fr) auto; gap: var(--space-md); height: min(72svh, 680px); padding: var(--space-lg); }
+.cloud__stage { position: relative; min-height: 0; overflow: hidden; }
+.cloud__stage canvas { position: absolute; inset: 0; z-index: 1; width: 100%; height: 100%; }
+/* Without script the footage stands upright in the middle; with it, phone.js maps it onto the turning screen. */
+.cloud__screen { display: block; height: 100%; width: auto; margin-inline: auto; object-fit: cover; object-position: 50% 0; border-radius: var(--space-xl); background: var(--color-paper-2); }
+.js .cloud__screen { position: absolute; top: 0; left: 0; margin: 0; width: 376px; max-width: none; /* phone.js maps exactly this box; a capped width crops the footage */ transform-origin: 0 0; visibility: hidden; }
+.cloud__cap { display: flex; align-items: center; justify-content: space-between; gap: var(--space-lg); margin-top: 0; }
+.cloud__cap span { max-width: 46ch; }
+.cloud__pause { flex-shrink: 0; min-height: 44px; padding: 0 var(--space-md); border: 0; border-radius: var(--radius-pill); background: transparent; color: var(--color-ink); box-shadow: inset 0 0 0 var(--rule-hair) var(--color-rule-2); font: 400 var(--text-sm)/1 var(--font-body); cursor: pointer; transition: background-color var(--dur-short) var(--ease-out); }
+.cloud__pause:hover { background: var(--color-paper-2); }
+.cloud__pause:active { transform: translateY(1px); }
+.cloud__pause:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.cloud__pause:disabled { opacity: 0.55; cursor: not-allowed; }
+.cloud__site { display: none; }
+.js .cloud__site { display: block; position: absolute; top: 0; left: 0; width: 376px; max-width: none; overflow: hidden; transform-origin: 0 0; visibility: hidden; background: var(--color-paper); } /* phone.js reveals it in Launch */
+.cloud__site img { position: absolute; top: 0; left: 0; width: 100%; height: auto; }
+
+/* The Dive: from the hero to Launch the phone stays pinned on the right; phone.js changes it with each chapter. */
+.dive { position: relative; --rail: clamp(360px, 36vw, 540px); }
+.dive > section > .container { padding-right: calc(var(--gutter) + var(--rail) + var(--gap-columns)); }
+.dive .hero__grid, .dive .stage__split, .dive .sites { grid-template-columns: minmax(0, 1fr); }
+.dive .stage__split { gap: var(--space-2xl); }
+.dive .stage__text { position: static; }
+.dive > .hero { padding-block: var(--space-xl); } /* the head sits mid-screen; the phone fills the rail beside it */
+.dive__rail { position: absolute; inset: 0; pointer-events: none; }
+.dive__rail > .container { display: flex; justify-content: flex-end; height: 100%; }
+.dive__phone { position: sticky; top: calc(var(--pill-h) + var(--space-xl)); width: var(--rail); height: min(calc(100svh - var(--pill-h) - 2 * var(--space-xl)), 820px); pointer-events: auto; transition: opacity var(--dur-short) var(--ease-out); }
+.log tr.is-lit th::after { content: ""; display: inline-block; width: 8px; height: 8px; margin-left: var(--space-sm); border-radius: var(--radius-pill); background: var(--color-accent); vertical-align: middle; } /* the row whose layer is lit on the phone */
+
+/* Ground: the night ocean (ocean.js), revealed as the black hero slides up. The plain paper shows if WebGL is missing. */
+.ocean { position: fixed; inset: 0; z-index: -1; width: 100%; height: 100lvh; opacity: 0; transition: opacity 1.2s var(--ease-out); pointer-events: none; }
+.ocean.is-on { opacity: 1; }
+.ocean-toggle { position: fixed; right: var(--space-md); bottom: var(--space-md); z-index: var(--z-sticky); min-height: 44px; padding: 0 var(--space-md); border: 0; border-radius: var(--radius-pill); background: color-mix(in oklab, var(--color-paper-2) 82%, transparent); color: var(--color-ink-2); box-shadow: inset 0 0 0 var(--rule-hair) var(--color-rule-2); font: 400 var(--text-sm)/1 var(--font-body); cursor: pointer; -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); transition: background-color var(--dur-short) var(--ease-out); }
+.ocean-toggle:hover { background: var(--color-paper-3); color: var(--color-ink); }
+.ocean-toggle:active { transform: translateY(1px); }
+.ocean-toggle:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.ocean-toggle[hidden] { display: none; }
+/* Faded, never hidden: it stays in the tab order and shows whenever it has focus (WCAG 2.2.2). */
+.js .ocean-toggle { opacity: 0; pointer-events: none; transition: opacity var(--dur-short) var(--ease-out), background-color var(--dur-short) var(--ease-out); }
+.js .ocean-toggle.is-shown, .js .ocean-toggle:focus-visible { opacity: 1; pointer-events: auto; }
+/* ?tune only: Daylen's slider panel for the ocean. Visitors never get it. */
+.ocean-tune { position: fixed; left: var(--space-md); bottom: var(--space-md); z-index: var(--z-modal); display: grid; gap: var(--space-xs); width: 300px; max-height: calc(100svh - 2 * var(--space-md)); overflow: auto; padding: var(--space-md); border-radius: var(--radius-card); background: var(--color-paper-2); box-shadow: inset 0 0 0 var(--rule-hair) var(--color-rule-2); font-size: var(--text-sm); color: var(--color-ink-2); }
+.ocean-tune label { display: grid; gap: var(--space-3xs); }
+.ocean-tune label span { display: flex; justify-content: space-between; gap: var(--space-sm); }
+.ocean-tune output { color: var(--color-ink); font-variant-numeric: tabular-nums; }
+.ocean-tune input { width: 100%; accent-color: var(--color-accent); }
+.ocean-tune__color { grid-template-columns: minmax(0, 1fr) 48px; align-items: center; }
+.ocean-tune input[type="color"] { height: 32px; padding: 0; border: 0; background: none; cursor: pointer; }
+.ocean-tune div { display: flex; gap: var(--space-xs); margin-top: var(--space-xs); }
+.ocean-tune button { min-height: 36px; padding: 0 var(--space-sm); border: 0; border-radius: var(--radius-pill); background: var(--color-paper-3); color: var(--color-ink); font: inherit; cursor: pointer; }
+.ocean-tune button:hover { background: var(--color-rule-2); }
+.ocean-tune.is-min label { display: none; }
+.ocean-tune.is-min { width: auto; }
+/* Text over the ocean: a tight dark edge plus a wide soft halo, so it reads on the bright water. Controls keep their own fills. */
+.stage, .close, .footer, .dive__phone figcaption { text-shadow: 0 1px 2px var(--color-paper), 0 0 6px var(--color-paper), 0 0 24px var(--color-paper); }
+.btn, .cloud__pause { text-shadow: none; }
+.stage figcaption, .close figcaption, .dive__phone figcaption { color: var(--color-ink-2); } /* grey sinks into the bright water */
+
+/* Stages */
+.stage { padding-block: var(--section-gap); border-top: var(--rule-hair) solid var(--color-rule); }
+.stage--quiet { background: color-mix(in oklab, var(--color-paper-2) 78%, transparent); color: var(--color-ink); border-top: 0; }
+.stage__head { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: var(--space-lg) var(--gap-columns); align-items: end; margin-bottom: var(--space-2xl); }
+.stage__split { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: var(--gap-columns); align-items: start; }
+.stage__text { display: grid; gap: var(--space-lg); position: sticky; top: calc(var(--nav-h) + var(--space-xl)); }
+
+.frame { position: relative; border-radius: var(--radius-card); overflow: hidden; }
+.frame--panel { aspect-ratio: var(--panel-ratio); }
+.frame--site { aspect-ratio: 16 / 10; }
+.frame--app { aspect-ratio: 2430 / 1560; }
+.frame--wide { aspect-ratio: 16 / 9; }
+.frame--empty { display: flex; align-items: flex-end; padding: var(--space-lg); background: var(--color-paper-3); color: var(--color-ink); box-shadow: inset 0 0 0 var(--rule-hair) var(--color-rule-2); }
+.frame--empty > span { font-size: var(--text-sm); font-weight: 400; color: var(--color-muted); }
+
+.panels { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-2xl) var(--space-lg); }
+
+/* The build table: a scan log */
+.log { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.log th, .log td { padding: var(--space-lg) var(--space-md) var(--space-lg) 0; border-bottom: var(--rule-hair) solid var(--color-rule-2); text-align: left; vertical-align: baseline; }
+.log thead th { padding-block: var(--space-sm); font-size: var(--text-sm); font-weight: 400; color: var(--color-muted); }
+.log tbody th { width: 24%; font-size: var(--text-title); font-weight: 300; font-variation-settings: "SHRP" 100; }
+.log td:last-child { width: 18%; color: var(--color-muted); }
+
+.sites { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--gap-columns); align-items: start; }
+
+/* TSSI: a ruled list of steps beside one pane */
+.tssi { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 9fr); gap: var(--gap-columns); align-items: start; }
+.tssi__tabs { display: grid; border-top: var(--rule-hair) solid var(--color-rule-2); }
+.tssi__tabs button { display: flex; align-items: center; gap: var(--space-sm); min-height: 56px; padding: 0; border: 0; border-bottom: var(--rule-hair) solid var(--color-rule-2); background: none; color: var(--color-muted); font: 400 var(--text-lg)/1.2 var(--font-body); text-align: left; cursor: pointer; transition: color var(--dur-short) var(--ease-out); }
+.tssi__tabs button::before { content: ""; width: 8px; height: 8px; border-radius: var(--radius-pill); box-shadow: inset 0 0 0 var(--rule-hair) var(--color-rule-2); }
+.tssi__tabs button:hover { color: var(--color-ink); }
+.tssi__tabs button[aria-selected="true"] { color: var(--color-ink); }
+.tssi__tabs button[aria-selected="true"]::before { box-shadow: inset 0 0 0 4px var(--color-accent); }
+.tssi__tabs button:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 2px; }
+.tssi__tabs button:active { transform: translateY(1px); }
+.tssi__tabs button:disabled { opacity: 0.55; cursor: not-allowed; }
+.tssi__panes { display: grid; gap: var(--space-2xl); }
+.js .tssi__panes { gap: 0; }
+
+.tssi__render { max-width: 640px; margin-top: var(--space-3xl); margin-left: calc((100% - var(--gap-columns)) * 3 / 12 + var(--gap-columns)); }
+
+/* How I design: three rules, each beside a figure that acts it out */
+.rules { display: grid; margin: 0; padding: 0; list-style: none; border-top: var(--rule-hair) solid var(--color-rule-2); }
+.rule { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: var(--space-xl) var(--gap-columns); align-items: center; padding-block: var(--space-2xl); border-bottom: var(--rule-hair) solid var(--color-rule-2); }
+.rule__fig { text-shadow: none; display: grid; place-items: center; height: 220px; padding: var(--space-xl); background: color-mix(in oklab, var(--color-paper-2) 78%, transparent); }
+.rule__text { display: grid; gap: var(--space-md); max-width: 62ch; }
+.rule__text p { margin: 0; color: var(--color-ink-2); }
+.rule__num { font-size: var(--text-sm); font-variant-numeric: tabular-nums; color: var(--color-muted) !important; }
+.rule h3 { margin: 0 0 var(--space-xs); font-size: var(--text-2xl); }
+.rule .links { margin-top: var(--space-xs); }
+
+/* 01: five steps, four fold away, the one that stays grows */
+.fig-steps { display: flex; align-items: center; width: 100%; max-width: 340px; height: 56px; }
+.fig-steps > span { flex: 0 0 auto; height: 48px; margin-right: 10px; border-radius: var(--radius-card); transition: flex-basis var(--dur-long) var(--ease-out), opacity var(--dur-short) var(--ease-out), margin-right var(--dur-long) var(--ease-out); }
+.fig-steps__cut { flex-basis: 0 !important; margin-right: 0 !important; opacity: 0; box-shadow: inset 0 0 0 var(--rule-hair) var(--color-rule-2); }
+.fig-steps__keep { display: flex; align-items: center; justify-content: center; overflow: hidden; flex-basis: 100% !important; margin-right: 0 !important; background: var(--color-accent); color: var(--color-accent-ink); font-size: var(--text-sm); font-weight: 400; white-space: nowrap; transition-delay: 1300ms !important; transition-duration: 600ms !important; }
+.fig-steps__keep i { font-style: normal; transition: opacity var(--dur-short) var(--ease-out) 1800ms; }
+.rules-armed .rule:not(.is-in) .fig-steps__keep i { opacity: 0; }
+.fig-steps__cut:nth-child(1) { transition-delay: 200ms; } .fig-steps__cut:nth-child(2) { transition-delay: 450ms; } .fig-steps__cut:nth-child(3) { transition-delay: 700ms; } .fig-steps__cut:nth-child(4) { transition-delay: 950ms; }
+.rules-armed .rule:not(.is-in) .fig-steps > span { flex-basis: 48px !important; margin-right: 10px !important; opacity: 1; }
+
+/* 02: one line runs through Design, Build and Launch */
+.fig-path { position: relative; display: flex; justify-content: space-between; width: 100%; max-width: 380px; }
+.fig-path__line { position: absolute; top: 11px; left: 12px; right: 12px; height: 2px; background: var(--color-rule-2); }
+.fig-path__fill { display: block; width: 100%; height: 100%; background: var(--color-accent); transition: width 1400ms linear; }
+.fig-path__node { position: relative; display: grid; justify-items: center; gap: var(--space-sm); }
+.fig-path__node::before { content: ""; width: 24px; height: 24px; border-radius: var(--radius-pill); background: var(--color-accent); box-shadow: 0 0 0 6px var(--color-paper-2); transition: background-color var(--dur-short) var(--ease-out); }
+.fig-path__node b { font-size: var(--text-sm); font-weight: 400; color: var(--color-ink-2); }
+.fig-path__node:nth-of-type(2)::before { transition-delay: 0ms; } .fig-path__node:nth-of-type(3)::before { transition-delay: 700ms; } .fig-path__node:nth-of-type(4)::before { transition-delay: 1400ms; }
+.rules-armed .rule:not(.is-in) .fig-path__fill { width: 0; }
+.rules-armed .rule:not(.is-in) .fig-path__node::before { background: var(--color-paper-3); }
+
+/* 03: a jagged line settles into a calm wave */
+.fig-calm { width: 100%; max-width: 380px; height: 120px; overflow: visible; }
+.fig-calm path { fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.fig-calm__rough { stroke: var(--color-muted); opacity: 0.18; transition: opacity 900ms var(--ease-out) 700ms; }
+.fig-calm__smooth { stroke: var(--color-accent); stroke-dasharray: 1; stroke-dashoffset: 0; transition: stroke-dashoffset 1600ms var(--ease-in-out) 300ms; }
+.rules-armed .rule:not(.is-in) .fig-calm__rough { opacity: 1; }
+.rules-armed .rule:not(.is-in) .fig-calm__smooth { stroke-dashoffset: 1; }
+
+@media (prefers-reduced-motion: reduce) {
+  .fig-steps > span, .fig-steps__keep i, .fig-path__fill, .fig-path__node::before, .fig-calm path { transition: none !important; }
+}
+
+/* Close */
+.close { padding-block: var(--section-gap-l) var(--section-gap); }
+.close__grid { display: grid; grid-template-columns: minmax(0, 1fr); }
+.close__text { display: grid; gap: var(--space-lg); max-width: 720px; }
+.facts { display: grid; margin: var(--space-md) 0 0; border-top: var(--rule-hair) solid var(--color-rule-2); }
+.facts > div { display: grid; grid-template-columns: 6rem minmax(0, 1fr); gap: var(--space-md); align-items: baseline; padding-block: var(--space-md); border-bottom: var(--rule-hair) solid var(--color-rule-2); }
+.facts dt { font-size: var(--text-sm); color: var(--color-muted); font-weight: 400; }
+.facts dd { margin: 0; font-size: var(--text-title); font-variation-settings: "SHRP" 100; }
+.fill { color: var(--color-muted); }
+
+.footer { padding-block: var(--space-3xl) var(--space-2xl); border-top: var(--rule-hair) solid var(--color-rule); }
+.footer__grid { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-xl) var(--gap-columns); }
+.signoff { max-width: none; font-size: var(--text-3xl); font-weight: 200; font-variation-settings: "SHRP" 100; line-height: 1.1; letter-spacing: var(--tracking-display); }
+.footer__links { display: grid; gap: var(--space-xs); margin: 0; padding: 0; list-style: none; }
+.footer__links a { color: var(--color-ink-2); }
+.legal { grid-column: 1 / -1; padding-top: var(--space-lg); border-top: var(--rule-hair) solid var(--color-rule); font-size: var(--text-sm); color: var(--color-muted); }
+
+@media (max-width: 60rem) {
+  .hero__grid, .stage__head, .stage__split, .sites, .tssi, .footer__grid { grid-template-columns: minmax(0, 1fr); gap: var(--space-xl); }
+  .stage__text { position: static; }
+  .cloud { height: 70svh; }
+  .dive > section > .container { padding-right: var(--gutter); }
+  .dive > .hero { min-height: auto; padding-bottom: var(--space-md); }
+  .dive__rail { position: static; padding-bottom: var(--space-xl); background: var(--color-paper); pointer-events: auto; }
+  .dive__rail > .container { display: block; }
+  .dive__phone { position: static; width: auto; height: 70svh; }
+  .rule { grid-template-columns: minmax(0, 1fr); }
+  .rule__fig { height: 180px; }
+  .tssi__render { margin-left: 0; margin-top: var(--space-2xl); }
+}
+@media (max-width: 40rem) {
+  .pill { gap: var(--space-sm); padding-left: var(--space-md); }
+  .pill a, .links a, .footer__links a { display: inline-flex; align-items: center; min-height: 44px; } /* thumb-sized targets */
+  .links { gap: 0 var(--space-xl); }
+  .pill a[href="#tssi"], .pill a[href="#approach"] { display: none; }
+  .pill .wordmark { margin-right: var(--space-xs); }
+  .panels { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .log tbody th { width: auto; }
+}

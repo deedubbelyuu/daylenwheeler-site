@@ -1,0 +1,42 @@
+/* Hallmark · shape: Conversational FAQ · genre: modern-minimal · theme: Rim, night (by request) · job: hire · draw: e686a3
+ * hero: Index · nav: masthead · footer: mast · imagery: screenshots 25 (capture.mjs, App Store listings), no photographs · signature: the three shipped products indexed on the first screen, the real screen of each held large beside the list
+ * axes: dark/grotesk-sans/warm · posture: committed · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E5 S4 R5 V4 · weakest: S, the instrument frame suits many products; corner ticks hold Daylen's own screens */
+/* Hallmark · waive 44c · hero: Index, the project list sits under the head on the text side and the preview is its picture · an Index hero lists Daylen's three projects under the headline, so the text column runs taller than one block */
+@import url("./scale.css");
+@import url("./base.css");
+@import url("./layout.css");
+
+/* Rim, night: warm black, warm off-white, Switzer 500, square hairlines, an orange signal and a sky-blue second. */
+:root {
+  color-scheme: dark;
+  --radius-card: 0; --rule-hair: 1px; --shadow-card: none;
+  --color-paper: oklch(9% 0.008 75); --color-paper-2: oklch(12.5% 0.009 75); --color-paper-3: oklch(6.5% 0.007 75);
+  --color-ink: oklch(94% 0.010 80); --color-ink-2: oklch(84% 0.011 80); --color-muted: oklch(68% 0.012 80);
+  --color-rule: oklch(25% 0.010 78); --color-rule-2: oklch(32% 0.010 78);
+  --color-accent: oklch(72% 0.17 45); --color-accent-ink: oklch(10% 0.02 45); --color-accent-2: oklch(74% 0.12 250); --color-focus: oklch(78% 0.15 45);
+  --font-display: "Switzer", ui-sans-serif, system-ui, sans-serif; --font-body: var(--font-display);
+  --label-font: var(--font-body);
+  --tracking-display: -0.04em; --display-weight: 500; --head-weight: 500; --head-fvs: normal;
+  --radius-pill: 0;
+  --band-bg: var(--color-paper-3); --band-ink: var(--color-ink); --band-muted: var(--color-muted); --band-rule: var(--color-rule); --band-focus: var(--color-focus);
+  --btn-bg: var(--color-accent); --btn-ink: var(--color-accent-ink); --btn-bg-hover: oklch(77% 0.16 45); --btn-border: var(--color-accent);
+  --slot-bg: var(--color-paper-2); --frame-line: oklch(94% 0.010 80 / 0.08);
+  --tick: oklch(68% 0.012 80);
+  --bg-line: oklch(46% 0.012 78);
+}
+
+body { color: var(--color-ink-2); }
+h1, h2, .wordmark, .index__name, .offer dt, .close__facts dd, .footer__mark { color: var(--color-ink); }
+h2 { letter-spacing: -0.03em; }
+a { text-decoration-color: currentColor; text-decoration-line: none; }
+a:hover { text-decoration-line: underline; }
+.links a, .footer__links a { text-decoration-line: underline; text-decoration-color: var(--color-rule-2); }
+.head { padding-top: var(--space-lg); border-top: var(--rule-hair) solid var(--color-rule); }
+.path { border-top: var(--rule-hair) solid var(--color-rule-2); }
+.switch__tabs button[aria-selected="true"] { box-shadow: inset 0 -2px 0 var(--color-accent-2); }
+
+/* Corner ticks: two 12px L shapes just outside the frame. */
+.preview::before, .preview::after { content: ""; position: absolute; width: 12px; height: 12px; border: 0 solid var(--tick); pointer-events: none; z-index: var(--z-raised); }
+.preview::before { top: calc(-1 * var(--space-xs)); left: calc(-1 * var(--space-xs)); border-width: 1px 0 0 1px; }
+.preview::after { right: calc(-1 * var(--space-xs)); bottom: calc(-1 * var(--space-xs)); border-width: 0 1px 1px 0; }

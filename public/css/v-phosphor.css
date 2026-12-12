@@ -1,0 +1,40 @@
+/* Hallmark · shape: Conversational FAQ · genre: atmospheric · theme: Terminal (by request) · job: hire · draw: e686a3
+ * hero: Index · nav: masthead · footer: mast · imagery: screenshots 25 (capture.mjs, App Store listings), no glyph pictures · signature: the three shipped products indexed on the first screen, the real screen of each held large beside the list
+ * axes: dark/mono/chromatic-green · posture: committed · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: S, a mono surface fits any dev tool; the products' own screens carry the specifics */
+/* Hallmark · waive 44c · hero: Index, the project list sits under the head on the text side and the preview is its picture · an Index hero lists Daylen's three projects under the headline, so the text column runs taller than one block */
+@import url("./scale.css");
+@import url("./base.css");
+@import url("./layout.css");
+
+/* Phosphor: every glyph Martian Mono, heads wide and text narrow, one phosphor green on a green-cast black. */
+:root {
+  color-scheme: dark;
+  --radius-card: 0; --rule-hair: 1px; --shadow-card: none;
+  --color-paper: oklch(12.5% 0.012 150); --color-paper-2: oklch(16% 0.016 150); --color-paper-3: oklch(20.5% 0.022 150);
+  --color-ink: oklch(94% 0.03 140); --color-ink-2: oklch(82% 0.05 142); --color-muted: oklch(68% 0.06 145);
+  --color-rule: oklch(27% 0.028 148); --color-rule-2: oklch(38% 0.045 146);
+  --color-accent: oklch(87% 0.2 142); --color-accent-ink: oklch(14% 0.02 150); --color-focus: oklch(87% 0.2 142);
+  --color-accent-wash: oklch(23% 0.06 145);
+  --font-display: "Martian Mono", ui-monospace, monospace; --font-body: var(--font-display); --font-outlier: var(--font-display);
+  --label-font: var(--font-body);
+  --tracking-display: -0.02em; --display-weight: 500; --head-weight: 500; --head-fvs: normal;
+  --radius-pill: 0;
+  --text-display: clamp(2.25rem, 2.6vw + 1.25rem, 3.75rem); --text-section: clamp(2rem, 2vw + 1.25rem, 3.25rem); --text-2xl: 1.5rem; --text-3xl: 1.875rem;
+  --band-bg: var(--color-paper-2); --band-ink: var(--color-ink); --band-muted: var(--color-muted); --band-rule: var(--color-rule); --band-focus: var(--color-focus);
+  --btn-bg: var(--color-accent); --btn-ink: var(--color-accent-ink); --btn-bg-hover: oklch(93% 0.15 140); --btn-border: var(--color-accent);
+  --slot-bg: var(--color-paper-3); --frame-line: var(--color-rule);
+}
+
+body { font-stretch: 87.5%; line-height: 1.65; font-variant-numeric: tabular-nums; }
+h1, h2, h3, .wordmark, .index__name, .offer dt, .close__facts dd, .footer__mark { font-stretch: 112.5%; line-height: 1.12; }
+.hero h1 { line-height: 1.12; }
+a { color: var(--color-ink-2); text-decoration-style: dotted; text-decoration-color: currentColor; }
+a:hover { color: var(--color-accent); }
+.btn { transition: background-color var(--dur-micro) steps(1); }
+.index a { transition: background-color var(--dur-micro) steps(1); }
+.index a:hover, .index a[aria-current="true"] { background: var(--color-accent-wash); }
+.index a:hover .index__name, .index a[aria-current="true"] .index__name { color: var(--color-accent); text-decoration: none; }
+.path { border-top: var(--rule-hair) solid var(--color-rule-2); }
+.switch__tabs button[aria-selected="true"] { background: var(--color-accent-wash); }
+.switch__tabs button { padding-inline: var(--space-sm); }

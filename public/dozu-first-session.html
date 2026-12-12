@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your words first: Dozu's first-session redesign · Daylen Wheeler</title>
+  <meta name="description" content="A proposed redesign of Dozu's new-user flow: 11 taps to start generating a personalized session down to 6, with the user's own words asked for first.">
+  <meta name="theme-color" content="#111111">
+  <meta property="og:title" content="Your words first: Dozu's first-session redesign">
+  <meta property="og:description" content="11 taps to 6. A proposed redesign of how a new Dozu user gets to their first personalized session.">
+  <meta property="og:image" content="https://daylenwheeler.com/images/fs-cover.webp">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/inter-tight-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/portfolio.css">
+  <link rel="stylesheet" href="css/casestudy.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav wrap">
+    <nav class="nav__row" aria-label="Main">
+      <a class="nav__name" href="/">Daylen Wheeler</a>
+      <span class="nav__role mute">Hillsboro, OR · Open to remote work</span>
+      <span class="nav__links"><a href="/#method">About</a><span aria-hidden="true">/</span><a href="/#work">Work</a></span>
+      <a class="nav__cta" href="/#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main" class="wrap">
+
+    <div class="cs-top"><a class="crumb" href="/#dozu">← Dozu</a></div>
+
+    <header class="grid cs-head">
+      <h1>Your words first: a shorter path to a new user’s first session</h1>
+      <dl class="facts">
+        <div><dt>Product</dt><dd>Dozu, my iOS app (live on the App Store)</dd></div>
+        <div><dt>Work</dt><dd>Flow audit, three options, final flow, prototype</dd></div>
+        <div><dt>Tools</dt><dd>Figma (components, variants, auto layout, prototyping), Claude</dd></div>
+        <div><dt>Status</dt><dd>Proposed redesign, not shipped yet</dd></div>
+        <div><dt>When</dt><dd>December 2026</dd></div>
+      </dl>
+      <p class="case__lead">Dozu’s whole pitch is “made from your own words.” When I counted taps on the live app, a new user paid before typing a single word, then had to say what they wanted a second time. I redesigned the first session so <strong>their words come first and the paywall sells the session they just described.</strong></p>
+    </header>
+
+    <figure class="cs-cover">
+      <div class="shot"><img src="images/fs-cover.webp" width="1600" height="1000" alt="Case study cover: taps to start generating go from 11 before to 6 after. The current paywall sits next to the new first screen, which asks what's on your mind tonight."></div>
+    </figure>
+
+    <section class="cs-sec" aria-labelledby="s-problem">
+      <div class="grid">
+        <h2 id="s-problem"><small>01</small>The problem</h2>
+        <div class="cs-text">
+          <p>I took screenshots of every screen a brand-new user sees on the live app, from opening it to pressing play on their own session. <strong>11 taps before anything is generated, 13 before they hear it,</strong> and they state their goal twice.</p>
+          <p>The count wasn’t the real issue. The order was:</p>
+          <ul>
+            <li>Onboarding plays a canned demo of someone else’s sentence turning into a session. The user never types anything.</li>
+            <li>The paywall sells “sessions made from your own words” before they’ve said a word, and the free-trial plan doesn’t include them.</li>
+            <li>After paying, they land on the library. To make their session they find the Create tab, pick “session” or “story,” and describe their goal again.</li>
+            <li>A session takes about 15 minutes to make, and nothing plays while they wait.</li>
+            <li>dozuapp.com offers a single session for $2.99, but that option doesn’t appear anywhere in onboarding.</li>
+          </ul>
+        </div>
+      </div>
+      <figure class="cs-full">
+        <div class="strip strip--md"><img src="images/fs-before.webp" width="1893" height="1029" loading="lazy" alt="Four screens from the live app: a canned demo at tap 4, the paywall at taps 5 to 7, the Create hub at tap 9, and the generating screen at tap 12 with nothing playing."></div>
+        <figcaption><b>Before</b> <span>Real screenshots from the live app, Dec 11, 2026. <span class="hint">Scroll sideways.</span></span></figcaption>
+      </figure>
+    </section>
+
+    <section class="cs-sec" aria-labelledby="s-constraints">
+      <div class="grid">
+        <h2 id="s-constraints"><small>02</small>Constraints</h2>
+        <div class="cs-text">
+          <ul>
+            <li>Each session costs me about $1.10 to generate, so it can’t be free by default.</li>
+            <li>Sign in with Apple is needed to hold credits and sync across devices.</li>
+            <li>Every request goes through a three-layer safety check before anything is written.</li>
+            <li>People use Dozu at night, tired, with the screen dim. Every extra decision costs more than it would at noon.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="cs-sec" aria-labelledby="s-options">
+      <div class="grid">
+        <h2 id="s-options"><small>03</small>What I tried</h2>
+        <div class="cs-text">
+          <p>I sketched three flows as gray boxes and counted taps the same way for each, system sheets included.</p>
+        </div>
+        <div class="cs-full">
+          <ul class="opts">
+            <li>
+              <span class="tag">Option A · quick win</span>
+              <b>Put Create on Home</b>
+              <span class="taps">9 taps to start</span>
+              <p>Cheap to ship and it helps returning users too. But the demo is still fake and the goal is still asked twice. I’d ship it anyway as a separate fix, but it isn’t the answer.</p>
+            </li>
+            <li>
+              <span class="tag is-pick">Option B · chosen</span>
+              <b>Your words first, then pay for that session</b>
+              <span class="taps">6 taps to start · 8 to hear it</span>
+              <p>The demo becomes the real thing: you type what’s on your mind and see what Dozu will make. The paywall sells that session, $2.99 option included. Generation starts the moment you pay, and a library session plays while you wait.</p>
+            </li>
+            <li>
+              <span class="tag">Option C · rejected for now</span>
+              <b>First session free</b>
+              <span class="taps">4 taps to start</span>
+              <p>The shortest path. But every free session costs about $1.10 with no conversion data behind it, and it’s easy to farm with extra Apple IDs. Worth an A/B test against B once there’s traffic.</p>
+            </li>
+          </ul>
+        </div>
+        <div class="cs-full">
+          <ul class="bars" aria-label="Taps to start generating, by flow">
+            <li><span>Today</span><i style="--n:11"></i><span>11</span></li>
+            <li><span>A · Create on Home</span><i style="--n:9"></i><span>9</span></li>
+            <li class="is-pick"><span>B · Your words first</span><i style="--n:6"></i><span>6</span></li>
+            <li><span>C · First one free</span><i style="--n:4"></i><span>4</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="cs-sec" aria-labelledby="s-design">
+      <div class="grid">
+        <h2 id="s-design"><small>04</small>The design</h2>
+        <div class="cs-text">
+          <ol>
+            <li><strong>Welcome.</strong> Unchanged. The promise was already clear.</li>
+            <li><strong>“What’s on your mind tonight?”</strong> One text field with starter chips. It replaces both the goal cards and the canned demo.</li>
+            <li><strong>Your session.</strong> A title, length, narrator and ending. The ending defaults to “Drift to sleep” in the evening; the live app defaulted to “Wake up refreshed” at 6:30pm.</li>
+            <li><strong>Pay for this one.</strong> “Just this session · $2.99” sits next to Dozu Plus and is selected by default, because it matches what a first-timer came to do. The Lite trial is labeled plainly as not including custom sessions.</li>
+            <li><strong>Writing your session.</strong> Progress steps, a one-time “want a ping?” ask at the moment it makes sense, and a library session playing in the meantime.</li>
+            <li><strong>Ready.</strong> A notification, and the session at the top of Home.</li>
+            <li><strong>Player.</strong> Shows “Made from:” with their own words, so the connection is obvious.</li>
+          </ol>
+        </div>
+      </div>
+      <figure class="cs-full">
+        <div class="strip"><img src="images/fs-after.webp" width="3167" height="1027" loading="lazy" alt="The seven redesigned screens: Welcome, What's on your mind tonight, Here's what Dozu will make, a paywall with Just this session for $2.99 selected, Writing your session with a library session playing, a ready notification, and the player showing Made from with the user's words."></div>
+        <figcaption><b>After</b> <span>Built in Figma with components, variants and auto layout, and wired as a clickable prototype. Scroll sideways to see all seven.</span></figcaption>
+      </figure>
+      <div class="grid" style="margin-top:clamp(40px,5vw,64px)">
+        <h2><small>05</small>When things go wrong</h2>
+        <div class="cs-text">
+          <p><strong>Payment cancelled:</strong> no charge, their words are saved, and they can listen to something free tonight. <strong>Notifications off:</strong> the session waits at the top of Home. <strong>Request not allowed:</strong> no credit is used, their text stays in the box so they can edit it, and there’s a quiet line pointing to 988 for anyone who’s struggling.</p>
+        </div>
+      </div>
+      <figure class="cs-full">
+        <div class="strip strip--sm"><img src="images/fs-edges.webp" width="1400" height="1025" loading="lazy" alt="Three edge-case screens: No charge was made, Writing your session with a note that it will wait on Home, and We can't make this one with an Edit and try again button."></div>
+      </figure>
+    </section>
+
+    <section class="cs-sec" aria-labelledby="s-result">
+      <div class="grid">
+        <h2 id="s-result"><small>06</small>Result</h2>
+        <div class="cs-text">
+          <table class="cmp">
+            <thead><tr><th scope="col"></th><th scope="col">Before</th><th scope="col">After</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Taps to start generating</th><td>11</td><td>6</td></tr>
+              <tr><th scope="row">Taps to hear the session</th><td>13</td><td>8</td></tr>
+              <tr><th scope="row">Times the user states their goal</th><td>2</td><td>1</td></tr>
+              <tr><th scope="row">Something to listen to while waiting</th><td>No</td><td>Yes</td></tr>
+              <tr><th scope="row">$2.99 single session in onboarding</th><td>No</td><td>Yes</td></tr>
+            </tbody>
+          </table>
+          <p style="margin-top:20px"><span class="status">Proposed redesign, not shipped yet</span></p>
+          <p>These are tap counts from real screenshots, not conversion numbers. I don’t have results to share yet.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="cs-sec" aria-labelledby="s-next">
+      <div class="grid">
+        <h2 id="s-next"><small>07</small>What I’d test next</h2>
+        <div class="cs-text">
+          <ul>
+            <li>B against C (first session free), measured on paid sessions per new user and cost per paying user.</li>
+            <li>Whether selecting the $2.99 session or Dozu Plus by default brings in more money per new user over 30 days.</li>
+            <li>Whether playing something during the wait changes how many people come back when their session is ready.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="cs-sec" aria-labelledby="s-how">
+      <div class="grid">
+        <h2 id="s-how"><small>08</small>How I worked</h2>
+        <div class="cs-text">
+          <p>I screenshotted the live app, counted taps, marked where people were likely to quit, then compared three flows before picking one. I used Claude to help build the Figma file and draft this write-up, and I directed it and made the calls. It’s the same way I build my apps.</p>
+        </div>
+      </div>
+    </section>
+
+    <nav class="next-cs" aria-label="More case studies">
+      <span class="mute">Next case study</span>
+      <a href="dozu-ads">Dozu paid social ad set →</a>
+    </nav>
+  </main>
+
+  <footer class="foot wrap" style="margin-top:clamp(56px,8vw,96px)">
+    <div class="grid">
+      <p class="foot__sign">Thanks for reading this far.<br>Daylen</p>
+      <ul>
+        <li><a href="mailto:daylen@daylenwheeler.com">daylen@daylenwheeler.com</a></li>
+        <li><a href="https://dozuapp.com">dozuapp.com</a></li>
+        <li><a href="https://apps.apple.com/app/dozu-personalized-hypnosis/id6788900933">Dozu on the App Store</a></li>
+        <li><a href="daylen-wheeler-resume.pdf" type="application/pdf" target="_blank" rel="noopener">Résumé (PDF)</a></li>
+      </ul>
+      <p class="foot__legal">© 2026 Daylen Wheeler.<br>Apps published by Unbreakable LLC.</p>
+    </div>
+  </footer>
+</body>
+</html>

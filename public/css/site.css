@@ -1,0 +1,16 @@
+/* Hallmark · shape: Conversational FAQ · genre: editorial · theme: Specimen (deal 1/3, seed portfolio-daylen-wheeler-solo-e7e9·c4b00ea6·2026-12-09·r0) · job: hire · draw: e686a3
+ * hero: Index · nav: masthead · footer: mast (swapped from index columns: no sitemap yet) · imagery: screenshots 25 (capture.mjs, App Store listings), no photographs · signature: the three shipped products indexed on the first screen, the real screen of each held large beside the list
+ * axes: light/high-contrast-serif/cool · posture: restrained · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S5 R4 V4 · weakest: P, a portfolio is expected; the questions a hiring manager asks carry the argument (ships alone, craft, range, company work) */
+/* Hallmark · waive 44c · hero: Index, the project list sits under the head on the text side and the preview is its picture · an Index hero lists Daylen's three projects under the headline, so the text column runs taller than one block */
+/* Hallmark · hero-review: fix · 5 findings · 4 resolved 1 unresolved (public email: owner to supply)
+ * finish-review: subagent · 8 findings · 7 resolved 1 unresolved · gap: email slot is the page's one open blocker · sloplint: Floor 0 FAIL · Reflex 0 open (1 waived: 44c) */
+@import url("./tokens.css");
+@import url("./base.css");
+@import url("./layout.css");
+:root {
+  --band-bg: var(--color-ink); --band-ink: var(--color-paper);
+  --band-muted: oklch(80% 0.016 78); --band-rule: oklch(36% 0.014 60); --band-focus: oklch(72% 0.14 262);
+  --btn-bg: var(--color-ink); --btn-ink: var(--color-paper); --btn-bg-hover: var(--color-ink-2); --btn-border: var(--color-ink);
+  --slot-bg: var(--color-ink); --head-fvs: "opsz" 96;
+}

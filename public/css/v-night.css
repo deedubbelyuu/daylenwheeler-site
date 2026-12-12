@@ -1,0 +1,37 @@
+/* Hallmark · shape: Conversational FAQ · genre: editorial · theme: Editorial × Ribbon, dark (by request, mixed) · job: hire · draw: e686a3
+ * hero: Index · nav: masthead · footer: mast · imagery: screenshots 25 (capture.mjs, App Store listings), no photographs · signature: the three shipped products indexed on the first screen, the real screen of each held large beside the list
+ * axes: dark/display-condensed/chromatic-green · posture: restrained · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S5 R4 V4 · weakest: P, a portfolio is expected; the hiring manager's questions carry the argument */
+/* Hallmark · waive 44c · hero: Index, the project list sits under the head on the text side and the preview is its picture · an Index hero lists Daylen's three projects under the headline, so the text column runs taller than one block */
+@import url("./scale.css");
+@import url("./base.css");
+@import url("./layout.css");
+
+/* Night Edition: Editorial's condensed Bricolage and Source Serif, printed on a warm near-black, one printer's green. */
+:root {
+  color-scheme: dark;
+  --radius-card: 0; --rule-hair: 1px; --shadow-card: none;
+  --color-paper: oklch(14% 0.008 60); --color-paper-2: oklch(17.5% 0.009 60); --color-paper-3: oklch(21% 0.01 60);
+  --color-ink: oklch(94% 0.01 86); --color-ink-2: oklch(85% 0.011 86); --color-muted: oklch(70% 0.012 75);
+  --color-rule: oklch(29% 0.01 70); --color-rule-2: oklch(45% 0.012 75);
+  --color-accent: oklch(80% 0.14 152); --color-accent-ink: oklch(17% 0.03 152); --color-focus: oklch(82% 0.15 152);
+  --font-display: "Bricolage Grotesque", ui-sans-serif, sans-serif; --font-body: "Source Serif 4", ui-serif, Georgia, serif;
+  --label-font: var(--font-display);
+  --tracking-display: -0.012em; --display-weight: 800; --head-weight: 800; --head-fvs: "wdth" 75, "opsz" 96;
+  --rule-heavy: 4px; --radius-pill: 0;
+  --text-display: clamp(3.25rem, 5.5vw + 1rem, 6.25rem); --text-section: clamp(2.5rem, 3.2vw + 1rem, 4.25rem);
+  --band-bg: oklch(10.5% 0.007 60); --band-ink: var(--color-ink); --band-muted: var(--color-muted); --band-rule: var(--color-rule); --band-focus: var(--color-focus);
+  --btn-bg: var(--color-accent); --btn-ink: var(--color-accent-ink); --btn-bg-hover: oklch(86% 0.13 152); --btn-border: var(--color-accent);
+  --slot-bg: var(--color-paper-3); --frame-line: var(--color-rule);
+}
+
+body { font-size: 1.125rem; }
+.hero h1 { line-height: 0.92; }
+h2 { line-height: 1; }
+.wordmark, .index__name, .offer dt, .close__facts dd, .footer__mark { font-variation-settings: var(--head-fvs); }
+.masthead__link, .index__part, .caption, .links, .btn, .path dt, .close__facts dt, .footer__links, .footer__legal, .switch__tabs button, .switch__panels figcaption { font-variation-settings: "opsz" 12; font-weight: 500; }
+
+/* A heavy ink rule opens each section, the head flush under it. */
+.head { padding-top: var(--space-lg); border-top: var(--rule-heavy) solid var(--color-ink); }
+.close .container::before { content: ""; grid-column: 1 / -1; margin-bottom: var(--space-lg); border-top: var(--rule-heavy) solid var(--color-ink); }
+.path { border-top: var(--rule-heavy) solid var(--color-ink); }
